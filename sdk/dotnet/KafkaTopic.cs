@@ -159,6 +159,7 @@ namespace Pulumi.ConfluentCloud
         public Output<Outputs.KafkaTopicCredentials?> Credentials { get; private set; } = null!;
 
         [Output("httpEndpoint")]
+        [Obsolete(@"This property has been deprecated. Please use ""restEndpoint"" instead.")]
         public Output<string> HttpEndpoint { get; private set; } = null!;
 
         [Output("kafkaCluster")]
@@ -261,6 +262,7 @@ namespace Pulumi.ConfluentCloud
         }
 
         [Input("httpEndpoint")]
+        [Obsolete(@"This property has been deprecated. Please use ""restEndpoint"" instead.")]
         public Input<string>? HttpEndpoint { get; set; }
 
         [Input("kafkaCluster")]
@@ -321,6 +323,7 @@ namespace Pulumi.ConfluentCloud
         }
 
         [Input("httpEndpoint")]
+        [Obsolete(@"This property has been deprecated. Please use ""restEndpoint"" instead.")]
         public Input<string>? HttpEndpoint { get; set; }
 
         [Input("kafkaCluster")]
