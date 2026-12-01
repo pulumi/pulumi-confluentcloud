@@ -52,6 +52,7 @@ namespace Pulumi.ConfluentCloud.Outputs
         /// <summary>
         /// (Required String, **Deprecated**) The private HTTP endpoint of the Schema Registry cluster, for example, `https://lsrc.us-west-2.aws.private.stag.cpdev.cloud`. Please use the `PrivateRegionalRestEndpoints` attribute instead, which supersedes the `PrivateRestEndpoint` attribute.
         /// </summary>
+        [Obsolete(@"Please use the PrivateRegionalRestEndpoints attribute instead, which supersedes the PrivateRestEndpoint attribute.")]
         public readonly string PrivateRestEndpoint;
         /// <summary>
         /// (Required String) The ID of the Schema Registry region that the Schema Registry cluster belongs to, for example, `us-east4`.
@@ -103,7 +104,9 @@ namespace Pulumi.ConfluentCloud.Outputs
             Kind = kind;
             Package = package;
             PrivateRegionalRestEndpoints = privateRegionalRestEndpoints;
+#pragma warning disable CS0618
             PrivateRestEndpoint = privateRestEndpoint;
+#pragma warning restore CS0618
             Region = region;
             ResourceName = resourceName;
             RestEndpoint = restEndpoint;

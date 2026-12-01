@@ -28,7 +28,7 @@ namespace Pulumi.ConfluentCloud
     /// {
     ///     var example = new ConfluentCloud.NotificationsResourceSubscription("example", new()
     ///     {
-    ///         Resource = $"{exampleConfluentKafkaCluster.RbacCrn}/connector={exampleConfluentConnector.ConfigNonsensitive.Name}",
+    ///         Resource = $"{exampleConfluentKafkaCluster.RbacCrn}/connector={exampleConfluentConnector.ConfigNonsensitive["name"]}",
     ///         ResourceType = "CONNECTOR",
     ///         NotificationType = new ConfluentCloud.Inputs.NotificationsResourceSubscriptionNotificationTypeArgs
     ///         {

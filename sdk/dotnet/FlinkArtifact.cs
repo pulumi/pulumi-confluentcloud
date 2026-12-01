@@ -82,6 +82,7 @@ namespace Pulumi.ConfluentCloud
         /// Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
         [Output("class")]
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public Output<string?> Class { get; private set; } = null!;
 
         /// <summary>
@@ -200,6 +201,7 @@ namespace Pulumi.ConfluentCloud
         /// Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
         [Input("class")]
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public Input<string>? Class { get; set; }
 
         /// <summary>
@@ -274,6 +276,7 @@ namespace Pulumi.ConfluentCloud
         /// Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
         [Input("class")]
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public Input<string>? Class { get; set; }
 
         /// <summary>

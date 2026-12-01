@@ -151,6 +151,7 @@ namespace Pulumi.ConfluentCloud
         /// (Required String) Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
         [Input("class")]
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public string? Class { get; set; }
 
         /// <summary>
@@ -194,6 +195,7 @@ namespace Pulumi.ConfluentCloud
         /// (Required String) Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
         [Input("class")]
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public Input<string>? Class { get; set; }
 
         /// <summary>
@@ -242,6 +244,7 @@ namespace Pulumi.ConfluentCloud
         /// <summary>
         /// (Required String) Java class or alias for the Flink Artifact as provided by developer.
         /// </summary>
+        [Obsolete(@"The ""class"" attribute has been deprecated and will be removed in the next major version of the provider (3.0.0). Refer to the Upgrade Guide at https://registry.terraform.io/providers/confluentinc/confluent/latest/docs/guides/version-3-upgrade for more details. The guide will be published once version 3.0.0 is released.")]
         public readonly string Class;
         public readonly string Cloud;
         /// <summary>
@@ -296,7 +299,9 @@ namespace Pulumi.ConfluentCloud
             ImmutableArray<Outputs.GetFlinkArtifactVersionResult> versions)
         {
             ApiVersion = apiVersion;
+#pragma warning disable CS0618
             Class = @class;
+#pragma warning restore CS0618
             Cloud = cloud;
             ContentFormat = contentFormat;
             Description = description;

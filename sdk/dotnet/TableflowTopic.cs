@@ -231,6 +231,7 @@ namespace Pulumi.ConfluentCloud
         /// The strategy to handle record failures in the Tableflow enabled topic during materialization. Accepted values are `SKIP`, `SUSPEND`. For `SKIP`, we skip the bad records and move to the next record. For `SUSPEND`, we suspend the materialization of the topic.
         /// </summary>
         [Output("recordFailureStrategy")]
+        [Obsolete(@"This attribute is deprecated and will be removed in a future release.")]
         public Output<string> RecordFailureStrategy { get; private set; } = null!;
 
         /// <summary>
@@ -393,6 +394,7 @@ namespace Pulumi.ConfluentCloud
         /// The strategy to handle record failures in the Tableflow enabled topic during materialization. Accepted values are `SKIP`, `SUSPEND`. For `SKIP`, we skip the bad records and move to the next record. For `SUSPEND`, we suspend the materialization of the topic.
         /// </summary>
         [Input("recordFailureStrategy")]
+        [Obsolete(@"This attribute is deprecated and will be removed in a future release.")]
         public Input<string>? RecordFailureStrategy { get; set; }
 
         /// <summary>
@@ -513,6 +515,7 @@ namespace Pulumi.ConfluentCloud
         /// The strategy to handle record failures in the Tableflow enabled topic during materialization. Accepted values are `SKIP`, `SUSPEND`. For `SKIP`, we skip the bad records and move to the next record. For `SUSPEND`, we suspend the materialization of the topic.
         /// </summary>
         [Input("recordFailureStrategy")]
+        [Obsolete(@"This attribute is deprecated and will be removed in a future release.")]
         public Input<string>? RecordFailureStrategy { get; set; }
 
         /// <summary>
