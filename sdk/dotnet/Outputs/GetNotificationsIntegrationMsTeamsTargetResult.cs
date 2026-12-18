@@ -13,15 +13,9 @@ namespace Pulumi.ConfluentCloud.Outputs
     [OutputType]
     public sealed class GetNotificationsIntegrationMsTeamsTargetResult
     {
-        /// <summary>
-        /// (String) MS Teams Webhook URL for the particular team channel
-        /// </summary>
-        public readonly string WebhookUrl;
-
         [OutputConstructor]
-        private GetNotificationsIntegrationMsTeamsTargetResult(string webhookUrl)
+        private GetNotificationsIntegrationMsTeamsTargetResult()
         {
-            WebhookUrl = webhookUrl;
         }
     }
 }

@@ -4,26 +4,11 @@
 package com.pulumi.confluentcloud.outputs;
 
 import com.pulumi.core.annotations.CustomType;
-import com.pulumi.exceptions.MissingRequiredPropertyException;
-import java.lang.String;
 import java.util.Objects;
 
 @CustomType
 public final class GetNotificationsIntegrationSlackTarget {
-    /**
-     * @return (String) MS Teams Webhook URL for the particular team channel
-     * 
-     */
-    private String webhookUrl;
-
     private GetNotificationsIntegrationSlackTarget() {}
-    /**
-     * @return (String) MS Teams Webhook URL for the particular team channel
-     * 
-     */
-    public String webhookUrl() {
-        return this.webhookUrl;
-    }
 
     public static Builder builder() {
         return new Builder();
@@ -34,24 +19,13 @@ public final class GetNotificationsIntegrationSlackTarget {
     }
     @CustomType.Builder
     public static final class Builder {
-        private String webhookUrl;
         public Builder() {}
         public Builder(GetNotificationsIntegrationSlackTarget defaults) {
     	      Objects.requireNonNull(defaults);
-    	      this.webhookUrl = defaults.webhookUrl;
         }
 
-        @CustomType.Setter
-        public Builder webhookUrl(String webhookUrl) {
-            if (webhookUrl == null) {
-              throw new MissingRequiredPropertyException("GetNotificationsIntegrationSlackTarget", "webhookUrl");
-            }
-            this.webhookUrl = webhookUrl;
-            return this;
-        }
         public GetNotificationsIntegrationSlackTarget build() {
             final var _resultValue = new GetNotificationsIntegrationSlackTarget();
-            _resultValue.webhookUrl = webhookUrl;
             return _resultValue;
         }
     }

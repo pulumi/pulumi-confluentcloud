@@ -13,15 +13,9 @@ namespace Pulumi.ConfluentCloud.Outputs
     [OutputType]
     public sealed class GetNotificationsIntegrationWebhookTargetResult
     {
-        /// <summary>
-        /// (String) URL endpoint for the webhook
-        /// </summary>
-        public readonly string Url;
-
         [OutputConstructor]
-        private GetNotificationsIntegrationWebhookTargetResult(string url)
+        private GetNotificationsIntegrationWebhookTargetResult()
         {
-            Url = url;
         }
     }
 }

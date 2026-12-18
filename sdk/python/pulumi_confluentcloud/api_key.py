@@ -25,6 +25,7 @@ class ApiKeyArgs:
                  description: pulumi.Input[Optional[_builtins.str]] = None,
                  disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
                  display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                 expires_at: pulumi.Input[Optional[_builtins.str]] = None,
                  managed_resource: pulumi.Input[Optional['ApiKeyManagedResourceArgs']] = None):
         """
         The set of arguments for constructing a ApiKey resource.
@@ -33,6 +34,7 @@ class ApiKeyArgs:
         :param pulumi.Input[_builtins.str] description: A free-form description of the API Account.
         :param pulumi.Input[_builtins.bool] disable_wait_for_ready: An optional flag to disable wait-for-readiness on create. Its primary use case is for Cluster API Keys for private networking options when readiness check fails. Must be unset when importing. Defaults to `false`.
         :param pulumi.Input[_builtins.str] display_name: A human-readable name for the API Key.
+        :param pulumi.Input[_builtins.str] expires_at: The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
         :param pulumi.Input['ApiKeyManagedResourceArgs'] managed_resource: The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         """
         pulumi.set(__self__, "owner", owner)
@@ -42,6 +44,8 @@ class ApiKeyArgs:
             pulumi.set(__self__, "disable_wait_for_ready", disable_wait_for_ready)
         if display_name is not None:
             pulumi.set(__self__, "display_name", display_name)
+        if expires_at is not None:
+            pulumi.set(__self__, "expires_at", expires_at)
         if managed_resource is not None:
             pulumi.set(__self__, "managed_resource", managed_resource)
 
@@ -94,6 +98,18 @@ class ApiKeyArgs:
         pulumi.set(self, "display_name", value)
 
     @_builtins.property
+    @pulumi.getter(name="expiresAt")
+    def expires_at(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        """
+        return pulumi.get(self, "expires_at")
+
+    @expires_at.setter
+    def expires_at(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "expires_at", value)
+
+    @_builtins.property
     @pulumi.getter(name="managedResource")
     def managed_resource(self) -> pulumi.Input[Optional['ApiKeyManagedResourceArgs']]:
         """
@@ -112,6 +128,7 @@ class _ApiKeyState:
                  description: pulumi.Input[Optional[_builtins.str]] = None,
                  disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
                  display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                 expires_at: pulumi.Input[Optional[_builtins.str]] = None,
                  managed_resource: pulumi.Input[Optional['ApiKeyManagedResourceArgs']] = None,
                  owner: pulumi.Input[Optional['ApiKeyOwnerArgs']] = None,
                  secret: pulumi.Input[Optional[_builtins.str]] = None):
@@ -121,6 +138,7 @@ class _ApiKeyState:
         :param pulumi.Input[_builtins.str] description: A free-form description of the API Account.
         :param pulumi.Input[_builtins.bool] disable_wait_for_ready: An optional flag to disable wait-for-readiness on create. Its primary use case is for Cluster API Keys for private networking options when readiness check fails. Must be unset when importing. Defaults to `false`.
         :param pulumi.Input[_builtins.str] display_name: A human-readable name for the API Key.
+        :param pulumi.Input[_builtins.str] expires_at: The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
         :param pulumi.Input['ApiKeyManagedResourceArgs'] managed_resource: The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         :param pulumi.Input['ApiKeyOwnerArgs'] owner: The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
         :param pulumi.Input[_builtins.str] secret: (Required String, Sensitive) The secret of the API Key.
@@ -131,6 +149,8 @@ class _ApiKeyState:
             pulumi.set(__self__, "disable_wait_for_ready", disable_wait_for_ready)
         if display_name is not None:
             pulumi.set(__self__, "display_name", display_name)
+        if expires_at is not None:
+            pulumi.set(__self__, "expires_at", expires_at)
         if managed_resource is not None:
             pulumi.set(__self__, "managed_resource", managed_resource)
         if owner is not None:
@@ -173,6 +193,18 @@ class _ApiKeyState:
     @display_name.setter
     def display_name(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "display_name", value)
+
+    @_builtins.property
+    @pulumi.getter(name="expiresAt")
+    def expires_at(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        """
+        return pulumi.get(self, "expires_at")
+
+    @expires_at.setter
+    def expires_at(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "expires_at", value)
 
     @_builtins.property
     @pulumi.getter(name="managedResource")
@@ -220,6 +252,7 @@ class ApiKey(pulumi.CustomResource):
                  description: pulumi.Input[Optional[_builtins.str]] = None,
                  disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
                  display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                 expires_at: pulumi.Input[Optional[_builtins.str]] = None,
                  managed_resource: pulumi.Input[Optional[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']]] = None,
                  owner: pulumi.Input[Optional[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']]] = None,
                  __props__=None):
@@ -456,6 +489,7 @@ class ApiKey(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] description: A free-form description of the API Account.
         :param pulumi.Input[_builtins.bool] disable_wait_for_ready: An optional flag to disable wait-for-readiness on create. Its primary use case is for Cluster API Keys for private networking options when readiness check fails. Must be unset when importing. Defaults to `false`.
         :param pulumi.Input[_builtins.str] display_name: A human-readable name for the API Key.
+        :param pulumi.Input[_builtins.str] expires_at: The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
         :param pulumi.Input[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']] managed_resource: The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         :param pulumi.Input[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']] owner: The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
         """
@@ -711,6 +745,7 @@ class ApiKey(pulumi.CustomResource):
                  description: pulumi.Input[Optional[_builtins.str]] = None,
                  disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
                  display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                 expires_at: pulumi.Input[Optional[_builtins.str]] = None,
                  managed_resource: pulumi.Input[Optional[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']]] = None,
                  owner: pulumi.Input[Optional[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']]] = None,
                  __props__=None):
@@ -725,6 +760,7 @@ class ApiKey(pulumi.CustomResource):
             __props__.__dict__["description"] = description
             __props__.__dict__["disable_wait_for_ready"] = disable_wait_for_ready
             __props__.__dict__["display_name"] = display_name
+            __props__.__dict__["expires_at"] = expires_at
             __props__.__dict__["managed_resource"] = managed_resource
             if owner is None and not opts.urn:
                 raise TypeError("Missing required property 'owner'")
@@ -745,6 +781,7 @@ class ApiKey(pulumi.CustomResource):
             description: pulumi.Input[Optional[_builtins.str]] = None,
             disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
             display_name: pulumi.Input[Optional[_builtins.str]] = None,
+            expires_at: pulumi.Input[Optional[_builtins.str]] = None,
             managed_resource: pulumi.Input[Optional[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']]] = None,
             owner: pulumi.Input[Optional[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']]] = None,
             secret: pulumi.Input[Optional[_builtins.str]] = None) -> 'ApiKey':
@@ -758,6 +795,7 @@ class ApiKey(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] description: A free-form description of the API Account.
         :param pulumi.Input[_builtins.bool] disable_wait_for_ready: An optional flag to disable wait-for-readiness on create. Its primary use case is for Cluster API Keys for private networking options when readiness check fails. Must be unset when importing. Defaults to `false`.
         :param pulumi.Input[_builtins.str] display_name: A human-readable name for the API Key.
+        :param pulumi.Input[_builtins.str] expires_at: The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
         :param pulumi.Input[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']] managed_resource: The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         :param pulumi.Input[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']] owner: The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
         :param pulumi.Input[_builtins.str] secret: (Required String, Sensitive) The secret of the API Key.
@@ -769,6 +807,7 @@ class ApiKey(pulumi.CustomResource):
         __props__.__dict__["description"] = description
         __props__.__dict__["disable_wait_for_ready"] = disable_wait_for_ready
         __props__.__dict__["display_name"] = display_name
+        __props__.__dict__["expires_at"] = expires_at
         __props__.__dict__["managed_resource"] = managed_resource
         __props__.__dict__["owner"] = owner
         __props__.__dict__["secret"] = secret
@@ -780,6 +819,7 @@ class ApiKey(pulumi.CustomResource):
             description: pulumi.Input[Optional[_builtins.str]] = None,
             disable_wait_for_ready: pulumi.Input[Optional[_builtins.bool]] = None,
             display_name: pulumi.Input[Optional[_builtins.str]] = None,
+            expires_at: pulumi.Input[Optional[_builtins.str]] = None,
             managed_resource: pulumi.Input[Optional[Union['ApiKeyManagedResourceArgs', 'ApiKeyManagedResourceArgsDict', 'outputs.ApiKeyManagedResource']]] = None,
             owner: pulumi.Input[Optional[Union['ApiKeyOwnerArgs', 'ApiKeyOwnerArgsDict', 'outputs.ApiKeyOwner']]] = None,
             secret: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
@@ -787,6 +827,7 @@ class ApiKey(pulumi.CustomResource):
         __props__["description"] = description
         __props__["disableWaitForReady"] = disable_wait_for_ready
         __props__["displayName"] = display_name
+        __props__["expiresAt"] = expires_at
         __props__["managedResource"] = managed_resource
         __props__["owner"] = owner
         __props__["secret"] = secret
@@ -815,6 +856,14 @@ class ApiKey(pulumi.CustomResource):
         A human-readable name for the API Key.
         """
         return pulumi.get(self, "display_name")
+
+    @_builtins.property
+    @pulumi.getter(name="expiresAt")
+    def expires_at(self) -> pulumi.Output[_builtins.str]:
+        """
+        The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expires_at` reports that date. It can't be changed while the API Key is still valid: a change to `expires_at` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expires_at` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        """
+        return pulumi.get(self, "expires_at")
 
     @_builtins.property
     @pulumi.getter(name="managedResource")

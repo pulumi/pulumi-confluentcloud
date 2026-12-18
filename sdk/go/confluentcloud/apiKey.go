@@ -366,6 +366,8 @@ type ApiKey struct {
 	DisableWaitForReady pulumi.BoolPtrOutput `pulumi:"disableWaitForReady"`
 	// A human-readable name for the API Key.
 	DisplayName pulumi.StringOutput `pulumi:"displayName"`
+	// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+	ExpiresAt pulumi.StringOutput `pulumi:"expiresAt"`
 	// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
 	ManagedResource ApiKeyManagedResourcePtrOutput `pulumi:"managedResource"`
 	// The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
@@ -417,6 +419,8 @@ type apiKeyState struct {
 	DisableWaitForReady *bool `pulumi:"disableWaitForReady"`
 	// A human-readable name for the API Key.
 	DisplayName *string `pulumi:"displayName"`
+	// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+	ExpiresAt *string `pulumi:"expiresAt"`
 	// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
 	ManagedResource *ApiKeyManagedResource `pulumi:"managedResource"`
 	// The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
@@ -432,6 +436,8 @@ type ApiKeyState struct {
 	DisableWaitForReady pulumi.BoolPtrInput
 	// A human-readable name for the API Key.
 	DisplayName pulumi.StringPtrInput
+	// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+	ExpiresAt pulumi.StringPtrInput
 	// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
 	ManagedResource ApiKeyManagedResourcePtrInput
 	// The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
@@ -457,6 +463,8 @@ type apiKeyArgs struct {
 	DisableWaitForReady *bool `pulumi:"disableWaitForReady"`
 	// A human-readable name for the API Key.
 	DisplayName *string `pulumi:"displayName"`
+	// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+	ExpiresAt *string `pulumi:"expiresAt"`
 	// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
 	ManagedResource *ApiKeyManagedResource `pulumi:"managedResource"`
 	// The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
@@ -471,6 +479,8 @@ type ApiKeyArgs struct {
 	DisableWaitForReady pulumi.BoolPtrInput
 	// A human-readable name for the API Key.
 	DisplayName pulumi.StringPtrInput
+	// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+	ExpiresAt pulumi.StringPtrInput
 	// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
 	ManagedResource ApiKeyManagedResourcePtrInput
 	// The owner to which the API Key belongs. The owner can be one of 'iam.v2.User', 'iam.v2.ServiceAccount'.
@@ -577,6 +587,11 @@ func (o ApiKeyOutput) DisableWaitForReady() pulumi.BoolPtrOutput {
 // A human-readable name for the API Key.
 func (o ApiKeyOutput) DisplayName() pulumi.StringOutput {
 	return o.ApplyT(func(v *ApiKey) pulumi.StringOutput { return v.DisplayName }).(pulumi.StringOutput)
+}
+
+// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+func (o ApiKeyOutput) ExpiresAt() pulumi.StringOutput {
+	return o.ApplyT(func(v *ApiKey) pulumi.StringOutput { return v.ExpiresAt }).(pulumi.StringOutput)
 }
 
 // The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.

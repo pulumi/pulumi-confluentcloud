@@ -292,6 +292,10 @@ export class ApiKey extends pulumi.CustomResource {
      */
     declare public readonly displayName: pulumi.Output<string>;
     /**
+     * The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+     */
+    declare public readonly expiresAt: pulumi.Output<string>;
+    /**
      * The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
      */
     declare public readonly managedResource: pulumi.Output<outputs.ApiKeyManagedResource | undefined>;
@@ -320,6 +324,7 @@ export class ApiKey extends pulumi.CustomResource {
             resourceInputs["description"] = state?.description;
             resourceInputs["disableWaitForReady"] = state?.disableWaitForReady;
             resourceInputs["displayName"] = state?.displayName;
+            resourceInputs["expiresAt"] = state?.expiresAt;
             resourceInputs["managedResource"] = state?.managedResource;
             resourceInputs["owner"] = state?.owner;
             resourceInputs["secret"] = state?.secret;
@@ -331,6 +336,7 @@ export class ApiKey extends pulumi.CustomResource {
             resourceInputs["description"] = args?.description;
             resourceInputs["disableWaitForReady"] = args?.disableWaitForReady;
             resourceInputs["displayName"] = args?.displayName;
+            resourceInputs["expiresAt"] = args?.expiresAt;
             resourceInputs["managedResource"] = args?.managedResource;
             resourceInputs["owner"] = args?.owner;
             resourceInputs["secret"] = undefined /*out*/;
@@ -358,6 +364,10 @@ export interface ApiKeyState {
      * A human-readable name for the API Key.
      */
     displayName?: pulumi.Input<string | undefined>;
+    /**
+     * The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+     */
+    expiresAt?: pulumi.Input<string | undefined>;
     /**
      * The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
      */
@@ -388,6 +398,10 @@ export interface ApiKeyArgs {
      * A human-readable name for the API Key.
      */
     displayName?: pulumi.Input<string | undefined>;
+    /**
+     * The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+     */
+    expiresAt?: pulumi.Input<string | undefined>;
     /**
      * The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
      */

@@ -51,6 +51,8 @@ namespace Pulumi.ConfluentCloud
     /// $ pulumi import confluentcloud:index/notificationsIntegration:NotificationsIntegration example int-abc123
     /// ```
     /// 
+    /// &gt; **Note:** The API never returns `slack_target.webhook_url`, `webhook_target.url` or `ms_teams_target.webhook_url`, so the imported state has no URL and the first plan after importing shows an in-place update that sends the configured URL.
+    /// 
     /// &gt; **Warning:** Do not forget to delete terminal command history afterwards for security purposes.
     /// </summary>
     [ConfluentCloudResourceType("confluentcloud:index/notificationsIntegration:NotificationsIntegration")]

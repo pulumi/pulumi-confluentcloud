@@ -15175,7 +15175,7 @@ type KafkaClusterDedicated struct {
 	//
 	// > **Warning:** You can only upgrade clusters from `basic` to `standard`.
 	//
-	// > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+	// > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
 	//
 	// > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
 	Cku int `pulumi:"cku"`
@@ -15206,7 +15206,7 @@ type KafkaClusterDedicatedArgs struct {
 	//
 	// > **Warning:** You can only upgrade clusters from `basic` to `standard`.
 	//
-	// > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+	// > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
 	//
 	// > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
 	Cku pulumi.IntInput `pulumi:"cku"`
@@ -15302,7 +15302,7 @@ func (o KafkaClusterDedicatedOutput) ToKafkaClusterDedicatedPtrOutputWithContext
 //
 // > **Warning:** You can only upgrade clusters from `basic` to `standard`.
 //
-// > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+// > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
 //
 // > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
 func (o KafkaClusterDedicatedOutput) Cku() pulumi.IntOutput {
@@ -15352,7 +15352,7 @@ func (o KafkaClusterDedicatedPtrOutput) Elem() KafkaClusterDedicatedOutput {
 //
 // > **Warning:** You can only upgrade clusters from `basic` to `standard`.
 //
-// > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+// > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
 //
 // > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
 func (o KafkaClusterDedicatedPtrOutput) Cku() pulumi.IntPtrOutput {
@@ -46401,8 +46401,6 @@ func (o GetNotificationsIntegrationInAppTargetUserArrayOutput) Index(i pulumi.In
 }
 
 type GetNotificationsIntegrationMsTeamsTarget struct {
-	// (String) MS Teams Webhook URL for the particular team channel
-	WebhookUrl string `pulumi:"webhookUrl"`
 }
 
 // GetNotificationsIntegrationMsTeamsTargetInput is an input type that accepts GetNotificationsIntegrationMsTeamsTargetArgs and GetNotificationsIntegrationMsTeamsTargetOutput values.
@@ -46417,8 +46415,6 @@ type GetNotificationsIntegrationMsTeamsTargetInput interface {
 }
 
 type GetNotificationsIntegrationMsTeamsTargetArgs struct {
-	// (String) MS Teams Webhook URL for the particular team channel
-	WebhookUrl pulumi.StringInput `pulumi:"webhookUrl"`
 }
 
 func (GetNotificationsIntegrationMsTeamsTargetArgs) ElementType() reflect.Type {
@@ -46470,11 +46466,6 @@ func (o GetNotificationsIntegrationMsTeamsTargetOutput) ToGetNotificationsIntegr
 
 func (o GetNotificationsIntegrationMsTeamsTargetOutput) ToGetNotificationsIntegrationMsTeamsTargetOutputWithContext(ctx context.Context) GetNotificationsIntegrationMsTeamsTargetOutput {
 	return o
-}
-
-// (String) MS Teams Webhook URL for the particular team channel
-func (o GetNotificationsIntegrationMsTeamsTargetOutput) WebhookUrl() pulumi.StringOutput {
-	return o.ApplyT(func(v GetNotificationsIntegrationMsTeamsTarget) string { return v.WebhookUrl }).(pulumi.StringOutput)
 }
 
 type GetNotificationsIntegrationMsTeamsTargetArrayOutput struct{ *pulumi.OutputState }
@@ -46595,8 +46586,6 @@ func (o GetNotificationsIntegrationRoleEmailTargetArrayOutput) Index(i pulumi.In
 }
 
 type GetNotificationsIntegrationSlackTarget struct {
-	// (String) MS Teams Webhook URL for the particular team channel
-	WebhookUrl string `pulumi:"webhookUrl"`
 }
 
 // GetNotificationsIntegrationSlackTargetInput is an input type that accepts GetNotificationsIntegrationSlackTargetArgs and GetNotificationsIntegrationSlackTargetOutput values.
@@ -46611,8 +46600,6 @@ type GetNotificationsIntegrationSlackTargetInput interface {
 }
 
 type GetNotificationsIntegrationSlackTargetArgs struct {
-	// (String) MS Teams Webhook URL for the particular team channel
-	WebhookUrl pulumi.StringInput `pulumi:"webhookUrl"`
 }
 
 func (GetNotificationsIntegrationSlackTargetArgs) ElementType() reflect.Type {
@@ -46664,11 +46651,6 @@ func (o GetNotificationsIntegrationSlackTargetOutput) ToGetNotificationsIntegrat
 
 func (o GetNotificationsIntegrationSlackTargetOutput) ToGetNotificationsIntegrationSlackTargetOutputWithContext(ctx context.Context) GetNotificationsIntegrationSlackTargetOutput {
 	return o
-}
-
-// (String) MS Teams Webhook URL for the particular team channel
-func (o GetNotificationsIntegrationSlackTargetOutput) WebhookUrl() pulumi.StringOutput {
-	return o.ApplyT(func(v GetNotificationsIntegrationSlackTarget) string { return v.WebhookUrl }).(pulumi.StringOutput)
 }
 
 type GetNotificationsIntegrationSlackTargetArrayOutput struct{ *pulumi.OutputState }
@@ -46888,8 +46870,6 @@ func (o GetNotificationsIntegrationUserEmailTargetUserArrayOutput) Index(i pulum
 }
 
 type GetNotificationsIntegrationWebhookTarget struct {
-	// (String) URL endpoint for the webhook
-	Url string `pulumi:"url"`
 }
 
 // GetNotificationsIntegrationWebhookTargetInput is an input type that accepts GetNotificationsIntegrationWebhookTargetArgs and GetNotificationsIntegrationWebhookTargetOutput values.
@@ -46904,8 +46884,6 @@ type GetNotificationsIntegrationWebhookTargetInput interface {
 }
 
 type GetNotificationsIntegrationWebhookTargetArgs struct {
-	// (String) URL endpoint for the webhook
-	Url pulumi.StringInput `pulumi:"url"`
 }
 
 func (GetNotificationsIntegrationWebhookTargetArgs) ElementType() reflect.Type {
@@ -46957,11 +46935,6 @@ func (o GetNotificationsIntegrationWebhookTargetOutput) ToGetNotificationsIntegr
 
 func (o GetNotificationsIntegrationWebhookTargetOutput) ToGetNotificationsIntegrationWebhookTargetOutputWithContext(ctx context.Context) GetNotificationsIntegrationWebhookTargetOutput {
 	return o
-}
-
-// (String) URL endpoint for the webhook
-func (o GetNotificationsIntegrationWebhookTargetOutput) Url() pulumi.StringOutput {
-	return o.ApplyT(func(v GetNotificationsIntegrationWebhookTarget) string { return v.Url }).(pulumi.StringOutput)
 }
 
 type GetNotificationsIntegrationWebhookTargetArrayOutput struct{ *pulumi.OutputState }

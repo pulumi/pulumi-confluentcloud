@@ -65,6 +65,21 @@ public final class ApiKeyArgs extends com.pulumi.resources.ResourceArgs {
     }
 
     /**
+     * The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can&#39;t be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+     * 
+     */
+    @Import(name="expiresAt")
+    private @Nullable Output<String> expiresAt;
+
+    /**
+     * @return The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can&#39;t be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+     * 
+     */
+    public Optional<Output<String>> expiresAt() {
+        return Optional.ofNullable(this.expiresAt);
+    }
+
+    /**
      * The resource associated with this object. The only resource that is supported is &#39;cmk.v2.Cluster&#39;, &#39;srcm.v2.Cluster&#39;, &#39;srcm.v3.Cluster&#39;.
      * 
      */
@@ -100,6 +115,7 @@ public final class ApiKeyArgs extends com.pulumi.resources.ResourceArgs {
         this.description = $.description;
         this.disableWaitForReady = $.disableWaitForReady;
         this.displayName = $.displayName;
+        this.expiresAt = $.expiresAt;
         this.managedResource = $.managedResource;
         this.owner = $.owner;
     }
@@ -183,6 +199,27 @@ public final class ApiKeyArgs extends com.pulumi.resources.ResourceArgs {
          */
         public Builder displayName(String displayName) {
             return displayName(Output.of(displayName));
+        }
+
+        /**
+         * @param expiresAt The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can&#39;t be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder expiresAt(@Nullable Output<String> expiresAt) {
+            $.expiresAt = expiresAt;
+            return this;
+        }
+
+        /**
+         * @param expiresAt The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `expiresAt` reports that date. It can&#39;t be changed while the API Key is still valid: a change to `expiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `expiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder expiresAt(String expiresAt) {
+            return expiresAt(Output.of(expiresAt));
         }
 
         /**

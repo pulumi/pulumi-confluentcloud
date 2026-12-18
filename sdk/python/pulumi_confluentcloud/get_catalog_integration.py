@@ -176,7 +176,7 @@ def get_catalog_integration(credentials: Optional[Union['GetCatalogIntegrationCr
             "key": env_admin_tableflow_api_key["id"],
             "secret": env_admin_tableflow_api_key["secret"],
         })
-    pulumi.export("retention-ms", example.retention_ms)
+    pulumi.export("display-name", example.display_name)
     ```
 
     ### Option #2: Manage a single Catalog Integration in the same Pulumi Stack
@@ -186,7 +186,7 @@ def get_catalog_integration(credentials: Optional[Union['GetCatalogIntegrationCr
     import pulumi_confluentcloud as confluentcloud
 
     example = confluentcloud.get_catalog_integration(id="tci-abc123")
-    pulumi.export("retention-ms", example.retention_ms)
+    pulumi.export("display-name", example.display_name)
     ```
 
 
@@ -240,7 +240,7 @@ def get_catalog_integration_output(credentials: pulumi.Input[Optional[Optional[U
             "key": env_admin_tableflow_api_key["id"],
             "secret": env_admin_tableflow_api_key["secret"],
         })
-    pulumi.export("retention-ms", example.retention_ms)
+    pulumi.export("display-name", example.display_name)
     ```
 
     ### Option #2: Manage a single Catalog Integration in the same Pulumi Stack
@@ -250,7 +250,7 @@ def get_catalog_integration_output(credentials: pulumi.Input[Optional[Optional[U
     import pulumi_confluentcloud as confluentcloud
 
     example = confluentcloud.get_catalog_integration(id="tci-abc123")
-    pulumi.export("retention-ms", example.retention_ms)
+    pulumi.export("display-name", example.display_name)
     ```
 
 

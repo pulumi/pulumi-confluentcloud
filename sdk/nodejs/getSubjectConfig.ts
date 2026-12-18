@@ -19,17 +19,22 @@ import * as utilities from "./utilities";
  * import * as pulumi from "@pulumi/pulumi";
  * import * as confluentcloud from "@pulumi/confluentcloud";
  *
- * const example = confluentcloud.getSubjectConfig({
+ * const essentials = confluentcloud.getSchemaRegistryCluster({
+ *     environment: {
+ *         id: "env-xyz456",
+ *     },
+ * });
+ * const example = essentials.then(essentials => confluentcloud.getSubjectConfig({
  *     schemaRegistryCluster: {
  *         id: essentials.id,
  *     },
  *     restEndpoint: essentials.restEndpoint,
  *     subjectName: "proto-purchase-value",
  *     credentials: {
- *         key: "<Schema Registry API Key for confluent_schema_registry_region.essentials>",
- *         secret: "<Schema Registry API Secret for confluent_schema_registry_region.essentials>",
+ *         key: "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
+ *         secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
  *     },
- * });
+ * }));
  * export const compatibilityLevel = example.then(example => example.compatibilityLevel);
  * ```
  *
@@ -121,17 +126,22 @@ export interface GetSubjectConfigResult {
  * import * as pulumi from "@pulumi/pulumi";
  * import * as confluentcloud from "@pulumi/confluentcloud";
  *
- * const example = confluentcloud.getSubjectConfig({
+ * const essentials = confluentcloud.getSchemaRegistryCluster({
+ *     environment: {
+ *         id: "env-xyz456",
+ *     },
+ * });
+ * const example = essentials.then(essentials => confluentcloud.getSubjectConfig({
  *     schemaRegistryCluster: {
  *         id: essentials.id,
  *     },
  *     restEndpoint: essentials.restEndpoint,
  *     subjectName: "proto-purchase-value",
  *     credentials: {
- *         key: "<Schema Registry API Key for confluent_schema_registry_region.essentials>",
- *         secret: "<Schema Registry API Secret for confluent_schema_registry_region.essentials>",
+ *         key: "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
+ *         secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
  *     },
- * });
+ * }));
  * export const compatibilityLevel = example.then(example => example.compatibilityLevel);
  * ```
  *

@@ -28,18 +28,26 @@ namespace Pulumi.ConfluentCloud
         /// 
         /// return await Deployment.RunAsync(() =&gt; 
         /// {
+        ///     var essentials = ConfluentCloud.GetSchemaRegistryCluster.Invoke(new()
+        ///     {
+        ///         Environment = new ConfluentCloud.Inputs.GetSchemaRegistryClusterEnvironmentInputArgs
+        ///         {
+        ///             Id = "env-xyz456",
+        ///         },
+        ///     });
+        /// 
         ///     var example = ConfluentCloud.GetSubjectConfig.Invoke(new()
         ///     {
         ///         SchemaRegistryCluster = new ConfluentCloud.Inputs.GetSubjectConfigSchemaRegistryClusterInputArgs
         ///         {
-        ///             Id = essentials.Id,
+        ///             Id = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.Id),
         ///         },
-        ///         RestEndpoint = essentials.RestEndpoint,
+        ///         RestEndpoint = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.RestEndpoint),
         ///         SubjectName = "proto-purchase-value",
         ///         Credentials = new ConfluentCloud.Inputs.GetSubjectConfigCredentialsInputArgs
         ///         {
-        ///             Key = "&lt;Schema Registry API Key for confluent_schema_registry_region.essentials&gt;",
-        ///             Secret = "&lt;Schema Registry API Secret for confluent_schema_registry_region.essentials&gt;",
+        ///             Key = "&lt;Schema Registry API Key for data.confluent_schema_registry_cluster.essentials&gt;",
+        ///             Secret = "&lt;Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials&gt;",
         ///         },
         ///     });
         /// 
@@ -92,18 +100,26 @@ namespace Pulumi.ConfluentCloud
         /// 
         /// return await Deployment.RunAsync(() =&gt; 
         /// {
+        ///     var essentials = ConfluentCloud.GetSchemaRegistryCluster.Invoke(new()
+        ///     {
+        ///         Environment = new ConfluentCloud.Inputs.GetSchemaRegistryClusterEnvironmentInputArgs
+        ///         {
+        ///             Id = "env-xyz456",
+        ///         },
+        ///     });
+        /// 
         ///     var example = ConfluentCloud.GetSubjectConfig.Invoke(new()
         ///     {
         ///         SchemaRegistryCluster = new ConfluentCloud.Inputs.GetSubjectConfigSchemaRegistryClusterInputArgs
         ///         {
-        ///             Id = essentials.Id,
+        ///             Id = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.Id),
         ///         },
-        ///         RestEndpoint = essentials.RestEndpoint,
+        ///         RestEndpoint = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.RestEndpoint),
         ///         SubjectName = "proto-purchase-value",
         ///         Credentials = new ConfluentCloud.Inputs.GetSubjectConfigCredentialsInputArgs
         ///         {
-        ///             Key = "&lt;Schema Registry API Key for confluent_schema_registry_region.essentials&gt;",
-        ///             Secret = "&lt;Schema Registry API Secret for confluent_schema_registry_region.essentials&gt;",
+        ///             Key = "&lt;Schema Registry API Key for data.confluent_schema_registry_cluster.essentials&gt;",
+        ///             Secret = "&lt;Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials&gt;",
         ///         },
         ///     });
         /// 
@@ -156,18 +172,26 @@ namespace Pulumi.ConfluentCloud
         /// 
         /// return await Deployment.RunAsync(() =&gt; 
         /// {
+        ///     var essentials = ConfluentCloud.GetSchemaRegistryCluster.Invoke(new()
+        ///     {
+        ///         Environment = new ConfluentCloud.Inputs.GetSchemaRegistryClusterEnvironmentInputArgs
+        ///         {
+        ///             Id = "env-xyz456",
+        ///         },
+        ///     });
+        /// 
         ///     var example = ConfluentCloud.GetSubjectConfig.Invoke(new()
         ///     {
         ///         SchemaRegistryCluster = new ConfluentCloud.Inputs.GetSubjectConfigSchemaRegistryClusterInputArgs
         ///         {
-        ///             Id = essentials.Id,
+        ///             Id = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.Id),
         ///         },
-        ///         RestEndpoint = essentials.RestEndpoint,
+        ///         RestEndpoint = essentials.Apply(getSchemaRegistryClusterResult =&gt; getSchemaRegistryClusterResult.RestEndpoint),
         ///         SubjectName = "proto-purchase-value",
         ///         Credentials = new ConfluentCloud.Inputs.GetSubjectConfigCredentialsInputArgs
         ///         {
-        ///             Key = "&lt;Schema Registry API Key for confluent_schema_registry_region.essentials&gt;",
-        ///             Secret = "&lt;Schema Registry API Secret for confluent_schema_registry_region.essentials&gt;",
+        ///             Key = "&lt;Schema Registry API Key for data.confluent_schema_registry_cluster.essentials&gt;",
+        ///             Secret = "&lt;Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials&gt;",
         ///         },
         ///     });
         /// 

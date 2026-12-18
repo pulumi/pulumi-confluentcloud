@@ -61,7 +61,7 @@ namespace Pulumi.ConfluentCloud
     /// 
     /// &gt; **Note:** Set `filename = ""` or use `IMPORT_CUSTOM_CONNECTOR_PLUGIN_VERSION_FILENAME` environment variables before importing a Custom Connector Plugin Version.
     /// 
-    /// &gt; **Note:** Set `cloud = ""` or use `IMPORT_CLOUD` environment variables before importing a Custom Connector Plugin Version.
+    /// &gt; **Note:** Set the `IMPORT_CLOUD` environment variable (one of `AWS`, `AZURE`, or `GCP`) before importing a Custom Connector Plugin Version.
     /// 
     /// &gt; **Note:** `CONFLUENT_CLOUD_API_KEY` and `CONFLUENT_CLOUD_API_SECRET` environment variables must be set before importing a Custom Connector Plugin.
     /// 
