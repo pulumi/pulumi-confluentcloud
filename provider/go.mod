@@ -1,6 +1,6 @@
 module github.com/pulumi/pulumi-confluentcloud/provider/v2
 
-go 1.26.10
+go 1.26.11
 
 replace github.com/confluentinc/terraform-provider-confluent => ../upstream
 
@@ -73,7 +73,7 @@ require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
-	github.com/confluentinc/ccloud-sdk-go-v2/apikeys v0.4.0 // indirect
+	github.com/confluentinc/ccloud-sdk-go-v2/apikeys v0.5.0 // indirect
 	github.com/confluentinc/ccloud-sdk-go-v2/byok v0.0.9 // indirect
 	github.com/confluentinc/ccloud-sdk-go-v2/cam v0.3.0 // indirect
 	github.com/confluentinc/ccloud-sdk-go-v2/ccpm v0.0.1 // indirect
