@@ -48,7 +48,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```
@@ -70,7 +70,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```
@@ -115,7 +115,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```
@@ -137,7 +137,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```
@@ -182,7 +182,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```
@@ -204,7 +204,7 @@ namespace Pulumi.ConfluentCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["retention-ms"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.RetentionMs),
+        ///         ["display-name"] = example.Apply(getCatalogIntegrationResult =&gt; getCatalogIntegrationResult.DisplayName),
         ///     };
         /// });
         /// ```

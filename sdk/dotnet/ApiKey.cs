@@ -343,6 +343,12 @@ namespace Pulumi.ConfluentCloud
         public Output<string> DisplayName { get; private set; } = null!;
 
         /// <summary>
+        /// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `ExpiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `ExpiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `ExpiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `Secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        /// </summary>
+        [Output("expiresAt")]
+        public Output<string> ExpiresAt { get; private set; } = null!;
+
+        /// <summary>
         /// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         /// </summary>
         [Output("managedResource")]
@@ -429,6 +435,12 @@ namespace Pulumi.ConfluentCloud
         public Input<string>? DisplayName { get; set; }
 
         /// <summary>
+        /// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `ExpiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `ExpiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `ExpiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `Secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        /// </summary>
+        [Input("expiresAt")]
+        public Input<string>? ExpiresAt { get; set; }
+
+        /// <summary>
         /// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.
         /// </summary>
         [Input("managedResource")]
@@ -465,6 +477,12 @@ namespace Pulumi.ConfluentCloud
         /// </summary>
         [Input("displayName")]
         public Input<string>? DisplayName { get; set; }
+
+        /// <summary>
+        /// The date on which the API Key expires, as an ISO 8601 UTC date (for example, `2026-12-31`). The API Key remains valid through the end of this date. If not set, the API Key never expires, unless the organization sets a maximum API key expiration, in which case the API Key expires at that maximum and `ExpiresAt` reports that date. It can't be changed while the API Key is still valid: a change to `ExpiresAt` is rejected at plan time. To use a different expiration, create a new `confluentcloud.ApiKey` resource, move consumers to it, then remove the old one. Once the API Key has expired, changing `ExpiresAt` replaces it: the expired API Key is deleted and a new one (with a new ID and `Secret`) is created with the new date. If other resources authenticate with this API Key, run `pulumi up -target` on it first, because refreshing those resources with the expired key fails.
+        /// </summary>
+        [Input("expiresAt")]
+        public Input<string>? ExpiresAt { get; set; }
 
         /// <summary>
         /// The resource associated with this object. The only resource that is supported is 'cmk.v2.Cluster', 'srcm.v2.Cluster', 'srcm.v3.Cluster'.

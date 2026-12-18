@@ -114,7 +114,7 @@ class GetNotificationsIntegrationResult:
     @pulumi.getter(name="msTeamsTargets")
     def ms_teams_targets(self) -> Sequence['outputs.GetNotificationsIntegrationMsTeamsTargetResult']:
         """
-        (Configuration Block) Supports the following:
+        (Configuration Block) Present when the integration targets MS Teams. The API doesn't return the webhook URL, so the block has no attributes.
         """
         return pulumi.get(self, "ms_teams_targets")
 
@@ -138,7 +138,7 @@ class GetNotificationsIntegrationResult:
     @pulumi.getter(name="slackTargets")
     def slack_targets(self) -> Sequence['outputs.GetNotificationsIntegrationSlackTargetResult']:
         """
-        (Configuration Block) Supports the following:
+        (Configuration Block) Present when the integration targets Slack. The API doesn't return the webhook URL, so the block has no attributes.
         """
         return pulumi.get(self, "slack_targets")
 
@@ -154,7 +154,7 @@ class GetNotificationsIntegrationResult:
     @pulumi.getter(name="webhookTargets")
     def webhook_targets(self) -> Sequence['outputs.GetNotificationsIntegrationWebhookTargetResult']:
         """
-        (Configuration Block) Supports the following:
+        (Configuration Block) Present when the integration targets a webhook. The API doesn't return the URL, so the block has no attributes.
         """
         return pulumi.get(self, "webhook_targets")
 

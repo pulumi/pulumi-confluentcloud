@@ -1627,7 +1627,7 @@ public final class ConfluentcloudFunctions {
      *                 .build())
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1661,7 +1661,7 @@ public final class ConfluentcloudFunctions {
      *             .id("tci-abc123")
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1719,7 +1719,7 @@ public final class ConfluentcloudFunctions {
      *                 .build())
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1753,7 +1753,7 @@ public final class ConfluentcloudFunctions {
      *             .id("tci-abc123")
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1811,7 +1811,7 @@ public final class ConfluentcloudFunctions {
      *                 .build())
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1845,7 +1845,7 @@ public final class ConfluentcloudFunctions {
      *             .id("tci-abc123")
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1903,7 +1903,7 @@ public final class ConfluentcloudFunctions {
      *                 .build())
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1937,7 +1937,7 @@ public final class ConfluentcloudFunctions {
      *             .id("tci-abc123")
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -1995,7 +1995,7 @@ public final class ConfluentcloudFunctions {
      *                 .build())
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -2029,7 +2029,7 @@ public final class ConfluentcloudFunctions {
      *             .id("tci-abc123")
      *             .build());
      * 
-     *         ctx.export("retention-ms", example.retentionMs());
+     *         ctx.export("display-name", example.displayName());
      *     }
      * }
      * }
@@ -21636,6 +21636,8 @@ public final class ConfluentcloudFunctions {
      * import com.pulumi.Pulumi;
      * import com.pulumi.core.Output;
      * import com.pulumi.confluentcloud.ConfluentcloudFunctions;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterArgs;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterEnvironmentArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigSchemaRegistryClusterArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigCredentialsArgs;
@@ -21652,15 +21654,21 @@ public final class ConfluentcloudFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
+     *         final var essentials = ConfluentcloudFunctions.getSchemaRegistryCluster(GetSchemaRegistryClusterArgs.builder()
+     *             .environment(GetSchemaRegistryClusterEnvironmentArgs.builder()
+     *                 .id("env-xyz456")
+     *                 .build())
+     *             .build());
+     * 
      *         final var example = ConfluentcloudFunctions.getSubjectConfig(GetSubjectConfigArgs.builder()
      *             .schemaRegistryCluster(GetSubjectConfigSchemaRegistryClusterArgs.builder()
-     *                 .id(essentials.get("id"))
+     *                 .id(essentials.id())
      *                 .build())
-     *             .restEndpoint(essentials.get("restEndpoint"))
+     *             .restEndpoint(essentials.restEndpoint())
      *             .subjectName("proto-purchase-value")
      *             .credentials(GetSubjectConfigCredentialsArgs.builder()
-     *                 .key("<Schema Registry API Key for confluent_schema_registry_region.essentials>")
-     *                 .secret("<Schema Registry API Secret for confluent_schema_registry_region.essentials>")
+     *                 .key("<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>")
+     *                 .secret("<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>")
      *                 .build())
      *             .build());
      * 
@@ -21725,6 +21733,8 @@ public final class ConfluentcloudFunctions {
      * import com.pulumi.Pulumi;
      * import com.pulumi.core.Output;
      * import com.pulumi.confluentcloud.ConfluentcloudFunctions;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterArgs;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterEnvironmentArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigSchemaRegistryClusterArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigCredentialsArgs;
@@ -21741,15 +21751,21 @@ public final class ConfluentcloudFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
+     *         final var essentials = ConfluentcloudFunctions.getSchemaRegistryCluster(GetSchemaRegistryClusterArgs.builder()
+     *             .environment(GetSchemaRegistryClusterEnvironmentArgs.builder()
+     *                 .id("env-xyz456")
+     *                 .build())
+     *             .build());
+     * 
      *         final var example = ConfluentcloudFunctions.getSubjectConfig(GetSubjectConfigArgs.builder()
      *             .schemaRegistryCluster(GetSubjectConfigSchemaRegistryClusterArgs.builder()
-     *                 .id(essentials.get("id"))
+     *                 .id(essentials.id())
      *                 .build())
-     *             .restEndpoint(essentials.get("restEndpoint"))
+     *             .restEndpoint(essentials.restEndpoint())
      *             .subjectName("proto-purchase-value")
      *             .credentials(GetSubjectConfigCredentialsArgs.builder()
-     *                 .key("<Schema Registry API Key for confluent_schema_registry_region.essentials>")
-     *                 .secret("<Schema Registry API Secret for confluent_schema_registry_region.essentials>")
+     *                 .key("<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>")
+     *                 .secret("<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>")
      *                 .build())
      *             .build());
      * 
@@ -21814,6 +21830,8 @@ public final class ConfluentcloudFunctions {
      * import com.pulumi.Pulumi;
      * import com.pulumi.core.Output;
      * import com.pulumi.confluentcloud.ConfluentcloudFunctions;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterArgs;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterEnvironmentArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigSchemaRegistryClusterArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigCredentialsArgs;
@@ -21830,15 +21848,21 @@ public final class ConfluentcloudFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
+     *         final var essentials = ConfluentcloudFunctions.getSchemaRegistryCluster(GetSchemaRegistryClusterArgs.builder()
+     *             .environment(GetSchemaRegistryClusterEnvironmentArgs.builder()
+     *                 .id("env-xyz456")
+     *                 .build())
+     *             .build());
+     * 
      *         final var example = ConfluentcloudFunctions.getSubjectConfig(GetSubjectConfigArgs.builder()
      *             .schemaRegistryCluster(GetSubjectConfigSchemaRegistryClusterArgs.builder()
-     *                 .id(essentials.get("id"))
+     *                 .id(essentials.id())
      *                 .build())
-     *             .restEndpoint(essentials.get("restEndpoint"))
+     *             .restEndpoint(essentials.restEndpoint())
      *             .subjectName("proto-purchase-value")
      *             .credentials(GetSubjectConfigCredentialsArgs.builder()
-     *                 .key("<Schema Registry API Key for confluent_schema_registry_region.essentials>")
-     *                 .secret("<Schema Registry API Secret for confluent_schema_registry_region.essentials>")
+     *                 .key("<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>")
+     *                 .secret("<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>")
      *                 .build())
      *             .build());
      * 
@@ -21903,6 +21927,8 @@ public final class ConfluentcloudFunctions {
      * import com.pulumi.Pulumi;
      * import com.pulumi.core.Output;
      * import com.pulumi.confluentcloud.ConfluentcloudFunctions;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterArgs;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterEnvironmentArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigSchemaRegistryClusterArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigCredentialsArgs;
@@ -21919,15 +21945,21 @@ public final class ConfluentcloudFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
+     *         final var essentials = ConfluentcloudFunctions.getSchemaRegistryCluster(GetSchemaRegistryClusterArgs.builder()
+     *             .environment(GetSchemaRegistryClusterEnvironmentArgs.builder()
+     *                 .id("env-xyz456")
+     *                 .build())
+     *             .build());
+     * 
      *         final var example = ConfluentcloudFunctions.getSubjectConfig(GetSubjectConfigArgs.builder()
      *             .schemaRegistryCluster(GetSubjectConfigSchemaRegistryClusterArgs.builder()
-     *                 .id(essentials.get("id"))
+     *                 .id(essentials.id())
      *                 .build())
-     *             .restEndpoint(essentials.get("restEndpoint"))
+     *             .restEndpoint(essentials.restEndpoint())
      *             .subjectName("proto-purchase-value")
      *             .credentials(GetSubjectConfigCredentialsArgs.builder()
-     *                 .key("<Schema Registry API Key for confluent_schema_registry_region.essentials>")
-     *                 .secret("<Schema Registry API Secret for confluent_schema_registry_region.essentials>")
+     *                 .key("<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>")
+     *                 .secret("<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>")
      *                 .build())
      *             .build());
      * 
@@ -21992,6 +22024,8 @@ public final class ConfluentcloudFunctions {
      * import com.pulumi.Pulumi;
      * import com.pulumi.core.Output;
      * import com.pulumi.confluentcloud.ConfluentcloudFunctions;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterArgs;
+     * import com.pulumi.confluentcloud.inputs.GetSchemaRegistryClusterEnvironmentArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigSchemaRegistryClusterArgs;
      * import com.pulumi.confluentcloud.inputs.GetSubjectConfigCredentialsArgs;
@@ -22008,15 +22042,21 @@ public final class ConfluentcloudFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
+     *         final var essentials = ConfluentcloudFunctions.getSchemaRegistryCluster(GetSchemaRegistryClusterArgs.builder()
+     *             .environment(GetSchemaRegistryClusterEnvironmentArgs.builder()
+     *                 .id("env-xyz456")
+     *                 .build())
+     *             .build());
+     * 
      *         final var example = ConfluentcloudFunctions.getSubjectConfig(GetSubjectConfigArgs.builder()
      *             .schemaRegistryCluster(GetSubjectConfigSchemaRegistryClusterArgs.builder()
-     *                 .id(essentials.get("id"))
+     *                 .id(essentials.id())
      *                 .build())
-     *             .restEndpoint(essentials.get("restEndpoint"))
+     *             .restEndpoint(essentials.restEndpoint())
      *             .subjectName("proto-purchase-value")
      *             .credentials(GetSubjectConfigCredentialsArgs.builder()
-     *                 .key("<Schema Registry API Key for confluent_schema_registry_region.essentials>")
-     *                 .secret("<Schema Registry API Secret for confluent_schema_registry_region.essentials>")
+     *                 .key("<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>")
+     *                 .secret("<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>")
      *                 .build())
      *             .build());
      * 

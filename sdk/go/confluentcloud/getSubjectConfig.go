@@ -31,6 +31,14 @@ import (
 //
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
+//			essentials, err := confluentcloud.GetSchemaRegistryCluster(ctx, &confluentcloud.GetSchemaRegistryClusterArgs{
+//				Environment: confluentcloud.GetSchemaRegistryClusterEnvironment{
+//					Id: "env-xyz456",
+//				},
+//			}, nil)
+//			if err != nil {
+//				return err
+//			}
 //			example, err := confluentcloud.GetSubjectConfig(ctx, &confluentcloud.LookupSubjectConfigArgs{
 //				SchemaRegistryCluster: confluentcloud.GetSubjectConfigSchemaRegistryCluster{
 //					Id: essentials.Id,
@@ -38,8 +46,8 @@ import (
 //				RestEndpoint: pulumi.StringRef(essentials.RestEndpoint),
 //				SubjectName:  "proto-purchase-value",
 //				Credentials: confluentcloud.GetSubjectConfigCredentials{
-//					Key:    "<Schema Registry API Key for confluent_schema_registry_region.essentials>",
-//					Secret: "<Schema Registry API Secret for confluent_schema_registry_region.essentials>",
+//					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
+//					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},
 //			}, nil)
 //			if err != nil {

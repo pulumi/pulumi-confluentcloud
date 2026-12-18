@@ -70,17 +70,17 @@ type LookupNotificationsIntegrationResult struct {
 	InAppTargets []GetNotificationsIntegrationInAppTarget `pulumi:"inAppTargets"`
 	// (String) Kind defines the object this REST resource represents.
 	Kind string `pulumi:"kind"`
-	// (Configuration Block) Supports the following:
+	// (Configuration Block) Present when the integration targets MS Teams. The API doesn't return the webhook URL, so the block has no attributes.
 	MsTeamsTargets []GetNotificationsIntegrationMsTeamsTarget `pulumi:"msTeamsTargets"`
 	// (String) The Confluent Resource Name of the Integration.
 	ResourceName string `pulumi:"resourceName"`
 	// (Configuration Block) Supports the following:
 	RoleEmailTargets []GetNotificationsIntegrationRoleEmailTarget `pulumi:"roleEmailTargets"`
-	// (Configuration Block) Supports the following:
+	// (Configuration Block) Present when the integration targets Slack. The API doesn't return the webhook URL, so the block has no attributes.
 	SlackTargets []GetNotificationsIntegrationSlackTarget `pulumi:"slackTargets"`
 	// (Configuration Block) Supports the following:
 	UserEmailTargets []GetNotificationsIntegrationUserEmailTarget `pulumi:"userEmailTargets"`
-	// (Configuration Block) Supports the following:
+	// (Configuration Block) Present when the integration targets a webhook. The API doesn't return the URL, so the block has no attributes.
 	WebhookTargets []GetNotificationsIntegrationWebhookTarget `pulumi:"webhookTargets"`
 }
 
@@ -145,7 +145,7 @@ func (o LookupNotificationsIntegrationResultOutput) Kind() pulumi.StringOutput {
 	return o.ApplyT(func(v LookupNotificationsIntegrationResult) string { return v.Kind }).(pulumi.StringOutput)
 }
 
-// (Configuration Block) Supports the following:
+// (Configuration Block) Present when the integration targets MS Teams. The API doesn't return the webhook URL, so the block has no attributes.
 func (o LookupNotificationsIntegrationResultOutput) MsTeamsTargets() GetNotificationsIntegrationMsTeamsTargetArrayOutput {
 	return o.ApplyT(func(v LookupNotificationsIntegrationResult) []GetNotificationsIntegrationMsTeamsTarget {
 		return v.MsTeamsTargets
@@ -164,7 +164,7 @@ func (o LookupNotificationsIntegrationResultOutput) RoleEmailTargets() GetNotifi
 	}).(GetNotificationsIntegrationRoleEmailTargetArrayOutput)
 }
 
-// (Configuration Block) Supports the following:
+// (Configuration Block) Present when the integration targets Slack. The API doesn't return the webhook URL, so the block has no attributes.
 func (o LookupNotificationsIntegrationResultOutput) SlackTargets() GetNotificationsIntegrationSlackTargetArrayOutput {
 	return o.ApplyT(func(v LookupNotificationsIntegrationResult) []GetNotificationsIntegrationSlackTarget {
 		return v.SlackTargets
@@ -178,7 +178,7 @@ func (o LookupNotificationsIntegrationResultOutput) UserEmailTargets() GetNotifi
 	}).(GetNotificationsIntegrationUserEmailTargetArrayOutput)
 }
 
-// (Configuration Block) Supports the following:
+// (Configuration Block) Present when the integration targets a webhook. The API doesn't return the URL, so the block has no attributes.
 func (o LookupNotificationsIntegrationResultOutput) WebhookTargets() GetNotificationsIntegrationWebhookTargetArrayOutput {
 	return o.ApplyT(func(v LookupNotificationsIntegrationResult) []GetNotificationsIntegrationWebhookTarget {
 		return v.WebhookTargets

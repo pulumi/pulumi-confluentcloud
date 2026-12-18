@@ -44,7 +44,7 @@ public final class GetNotificationsIntegrationResult {
      */
     private String kind;
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets MS Teams. The API doesn&#39;t return the webhook URL, so the block has no attributes.
      * 
      */
     private List<GetNotificationsIntegrationMsTeamsTarget> msTeamsTargets;
@@ -59,7 +59,7 @@ public final class GetNotificationsIntegrationResult {
      */
     private List<GetNotificationsIntegrationRoleEmailTarget> roleEmailTargets;
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets Slack. The API doesn&#39;t return the webhook URL, so the block has no attributes.
      * 
      */
     private List<GetNotificationsIntegrationSlackTarget> slackTargets;
@@ -69,7 +69,7 @@ public final class GetNotificationsIntegrationResult {
      */
     private List<GetNotificationsIntegrationUserEmailTarget> userEmailTargets;
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets a webhook. The API doesn&#39;t return the URL, so the block has no attributes.
      * 
      */
     private List<GetNotificationsIntegrationWebhookTarget> webhookTargets;
@@ -114,7 +114,7 @@ public final class GetNotificationsIntegrationResult {
         return this.kind;
     }
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets MS Teams. The API doesn&#39;t return the webhook URL, so the block has no attributes.
      * 
      */
     public List<GetNotificationsIntegrationMsTeamsTarget> msTeamsTargets() {
@@ -135,7 +135,7 @@ public final class GetNotificationsIntegrationResult {
         return this.roleEmailTargets;
     }
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets Slack. The API doesn&#39;t return the webhook URL, so the block has no attributes.
      * 
      */
     public List<GetNotificationsIntegrationSlackTarget> slackTargets() {
@@ -149,7 +149,7 @@ public final class GetNotificationsIntegrationResult {
         return this.userEmailTargets;
     }
     /**
-     * @return (Configuration Block) Supports the following:
+     * @return (Configuration Block) Present when the integration targets a webhook. The API doesn&#39;t return the URL, so the block has no attributes.
      * 
      */
     public List<GetNotificationsIntegrationWebhookTarget> webhookTargets() {

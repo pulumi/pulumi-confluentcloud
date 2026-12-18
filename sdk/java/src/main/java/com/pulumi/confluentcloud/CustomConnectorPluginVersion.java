@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  * 
  * &gt; **Note:** Set `filename = &#34;&#34;` or use `IMPORT_CUSTOM_CONNECTOR_PLUGIN_VERSION_FILENAME` environment variables before importing a Custom Connector Plugin Version.
  * 
- * &gt; **Note:** Set `cloud = &#34;&#34;` or use `IMPORT_CLOUD` environment variables before importing a Custom Connector Plugin Version.
+ * &gt; **Note:** Set the `IMPORT_CLOUD` environment variable (one of `AWS`, `AZURE`, or `GCP`) before importing a Custom Connector Plugin Version.
  * 
  * &gt; **Note:** `CONFLUENT_CLOUD_API_KEY` and `CONFLUENT_CLOUD_API_SECRET` environment variables must be set before importing a Custom Connector Plugin.
  * 

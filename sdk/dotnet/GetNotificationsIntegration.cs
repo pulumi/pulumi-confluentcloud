@@ -157,7 +157,7 @@ namespace Pulumi.ConfluentCloud
         /// </summary>
         public readonly string Kind;
         /// <summary>
-        /// (Configuration Block) Supports the following:
+        /// (Configuration Block) Present when the integration targets MS Teams. The API doesn't return the webhook URL, so the block has no attributes.
         /// </summary>
         public readonly ImmutableArray<Outputs.GetNotificationsIntegrationMsTeamsTargetResult> MsTeamsTargets;
         /// <summary>
@@ -169,7 +169,7 @@ namespace Pulumi.ConfluentCloud
         /// </summary>
         public readonly ImmutableArray<Outputs.GetNotificationsIntegrationRoleEmailTargetResult> RoleEmailTargets;
         /// <summary>
-        /// (Configuration Block) Supports the following:
+        /// (Configuration Block) Present when the integration targets Slack. The API doesn't return the webhook URL, so the block has no attributes.
         /// </summary>
         public readonly ImmutableArray<Outputs.GetNotificationsIntegrationSlackTargetResult> SlackTargets;
         /// <summary>
@@ -177,7 +177,7 @@ namespace Pulumi.ConfluentCloud
         /// </summary>
         public readonly ImmutableArray<Outputs.GetNotificationsIntegrationUserEmailTargetResult> UserEmailTargets;
         /// <summary>
-        /// (Configuration Block) Supports the following:
+        /// (Configuration Block) Present when the integration targets a webhook. The API doesn't return the URL, so the block has no attributes.
         /// </summary>
         public readonly ImmutableArray<Outputs.GetNotificationsIntegrationWebhookTargetResult> WebhookTargets;
 

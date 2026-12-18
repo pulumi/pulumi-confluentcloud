@@ -34,7 +34,7 @@ import * as utilities from "./utilities";
  *         },
  *     });
  *     return {
- *         "retention-ms": example.retentionMs,
+ *         "display-name": example.displayName,
  *     };
  * }
  * ```
@@ -50,7 +50,7 @@ import * as utilities from "./utilities";
  *         id: "tci-abc123",
  *     });
  *     return {
- *         "retention-ms": example.retentionMs,
+ *         "display-name": example.displayName,
  *     };
  * }
  * ```
@@ -139,7 +139,7 @@ export interface GetCatalogIntegrationResult {
  *         },
  *     });
  *     return {
- *         "retention-ms": example.retentionMs,
+ *         "display-name": example.displayName,
  *     };
  * }
  * ```
@@ -155,7 +155,7 @@ export interface GetCatalogIntegrationResult {
  *         id: "tci-abc123",
  *     });
  *     return {
- *         "retention-ms": example.retentionMs,
+ *         "display-name": example.displayName,
  *     };
  * }
  * ```

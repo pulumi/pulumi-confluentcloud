@@ -4354,7 +4354,7 @@ class KafkaClusterDedicated(dict):
                
                > **Warning:** You can only upgrade clusters from `basic` to `standard`.
                
-               > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+               > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
                
                > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
         :param _builtins.str encryption_key: The ID of the encryption key that is used to encrypt the data in the Kafka cluster.
@@ -4379,7 +4379,7 @@ class KafkaClusterDedicated(dict):
 
         > **Warning:** You can only upgrade clusters from `basic` to `standard`.
 
-        > **Note:** Currently, provisioning of a Dedicated Kafka cluster takes around 25 minutes on average but might take up to 24 hours. If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
+        > **Note:** Most new Dedicated Kafka clusters are provisioned in less than 2 hours ([Confluent documentation](https://docs.confluent.io/cloud/current/clusters/cluster-faq.html)). If you can't wait for the `pulumi up` step to finish, you can exit it and import the cluster by using the `pulumi import` command once it has been provisioned. When the cluster is provisioned, you will receive an email notification, and you can also follow updates on the Target Environment web page of the Confluent Cloud website.
 
         > **Note:** Refer to [eCKU/CKU comparison](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#ecku-cku-comparison) documentation for the minimum/maximum eCKU requirements for each cluster type.
         """
@@ -12757,20 +12757,8 @@ class GetNotificationsIntegrationInAppTargetUserResult(dict):
 
 @pulumi.output_type
 class GetNotificationsIntegrationMsTeamsTargetResult(dict):
-    def __init__(__self__, *,
-                 webhook_url: _builtins.str):
-        """
-        :param _builtins.str webhook_url: (String) MS Teams Webhook URL for the particular team channel
-        """
-        pulumi.set(__self__, "webhook_url", webhook_url)
-
-    @_builtins.property
-    @pulumi.getter(name="webhookUrl")
-    def webhook_url(self) -> _builtins.str:
-        """
-        (String) MS Teams Webhook URL for the particular team channel
-        """
-        return pulumi.get(self, "webhook_url")
+    def __init__(__self__):
+        pass
 
 
 @pulumi.output_type
@@ -12793,20 +12781,8 @@ class GetNotificationsIntegrationRoleEmailTargetResult(dict):
 
 @pulumi.output_type
 class GetNotificationsIntegrationSlackTargetResult(dict):
-    def __init__(__self__, *,
-                 webhook_url: _builtins.str):
-        """
-        :param _builtins.str webhook_url: (String) MS Teams Webhook URL for the particular team channel
-        """
-        pulumi.set(__self__, "webhook_url", webhook_url)
-
-    @_builtins.property
-    @pulumi.getter(name="webhookUrl")
-    def webhook_url(self) -> _builtins.str:
-        """
-        (String) MS Teams Webhook URL for the particular team channel
-        """
-        return pulumi.get(self, "webhook_url")
+    def __init__(__self__):
+        pass
 
 
 @pulumi.output_type
@@ -12847,20 +12823,8 @@ class GetNotificationsIntegrationUserEmailTargetUserResult(dict):
 
 @pulumi.output_type
 class GetNotificationsIntegrationWebhookTargetResult(dict):
-    def __init__(__self__, *,
-                 url: _builtins.str):
-        """
-        :param _builtins.str url: (String) URL endpoint for the webhook
-        """
-        pulumi.set(__self__, "url", url)
-
-    @_builtins.property
-    @pulumi.getter
-    def url(self) -> _builtins.str:
-        """
-        (String) URL endpoint for the webhook
-        """
-        return pulumi.get(self, "url")
+    def __init__(__self__):
+        pass
 
 
 @pulumi.output_type

@@ -70,7 +70,7 @@ export interface GetNotificationsIntegrationResult {
      */
     readonly kind: string;
     /**
-     * (Configuration Block) Supports the following:
+     * (Configuration Block) Present when the integration targets MS Teams. The API doesn't return the webhook URL, so the block has no attributes.
      */
     readonly msTeamsTargets: outputs.GetNotificationsIntegrationMsTeamsTarget[];
     /**
@@ -82,7 +82,7 @@ export interface GetNotificationsIntegrationResult {
      */
     readonly roleEmailTargets: outputs.GetNotificationsIntegrationRoleEmailTarget[];
     /**
-     * (Configuration Block) Supports the following:
+     * (Configuration Block) Present when the integration targets Slack. The API doesn't return the webhook URL, so the block has no attributes.
      */
     readonly slackTargets: outputs.GetNotificationsIntegrationSlackTarget[];
     /**
@@ -90,7 +90,7 @@ export interface GetNotificationsIntegrationResult {
      */
     readonly userEmailTargets: outputs.GetNotificationsIntegrationUserEmailTarget[];
     /**
-     * (Configuration Block) Supports the following:
+     * (Configuration Block) Present when the integration targets a webhook. The API doesn't return the URL, so the block has no attributes.
      */
     readonly webhookTargets: outputs.GetNotificationsIntegrationWebhookTarget[];
 }

@@ -12,11 +12,21 @@ namespace Pulumi.ConfluentCloud.Inputs
 
     public sealed class NotificationsIntegrationMsTeamsTargetArgs : global::Pulumi.ResourceArgs
     {
+        [Input("webhookUrl", required: true)]
+        private Input<string>? _webhookUrl;
+
         /// <summary>
         /// MS Teams Webhook URL for the particular team channel
         /// </summary>
-        [Input("webhookUrl", required: true)]
-        public Input<string> WebhookUrl { get; set; } = null!;
+        public Input<string>? WebhookUrl
+        {
+            get => _webhookUrl;
+            set
+            {
+                var emptySecret = Output.CreateSecret(0);
+                _webhookUrl = Output.Tuple<Input<string>?, int>(value, emptySecret).Apply(t => t.Item1);
+            }
+        }
 
         public NotificationsIntegrationMsTeamsTargetArgs()
         {

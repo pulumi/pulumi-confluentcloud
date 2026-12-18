@@ -12,11 +12,21 @@ namespace Pulumi.ConfluentCloud.Inputs
 
     public sealed class NotificationsIntegrationWebhookTargetGetArgs : global::Pulumi.ResourceArgs
     {
+        [Input("url", required: true)]
+        private Input<string>? _url;
+
         /// <summary>
         /// URL endpoint for the webhook
         /// </summary>
-        [Input("url", required: true)]
-        public Input<string> Url { get; set; } = null!;
+        public Input<string>? Url
+        {
+            get => _url;
+            set
+            {
+                var emptySecret = Output.CreateSecret(0);
+                _url = Output.Tuple<Input<string>?, int>(value, emptySecret).Apply(t => t.Item1);
+            }
+        }
 
         public NotificationsIntegrationWebhookTargetGetArgs()
         {

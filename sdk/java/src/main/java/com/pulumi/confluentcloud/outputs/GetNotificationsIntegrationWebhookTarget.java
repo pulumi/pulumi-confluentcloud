@@ -4,26 +4,11 @@
 package com.pulumi.confluentcloud.outputs;
 
 import com.pulumi.core.annotations.CustomType;
-import com.pulumi.exceptions.MissingRequiredPropertyException;
-import java.lang.String;
 import java.util.Objects;
 
 @CustomType
 public final class GetNotificationsIntegrationWebhookTarget {
-    /**
-     * @return (String) URL endpoint for the webhook
-     * 
-     */
-    private String url;
-
     private GetNotificationsIntegrationWebhookTarget() {}
-    /**
-     * @return (String) URL endpoint for the webhook
-     * 
-     */
-    public String url() {
-        return this.url;
-    }
 
     public static Builder builder() {
         return new Builder();
@@ -34,24 +19,13 @@ public final class GetNotificationsIntegrationWebhookTarget {
     }
     @CustomType.Builder
     public static final class Builder {
-        private String url;
         public Builder() {}
         public Builder(GetNotificationsIntegrationWebhookTarget defaults) {
     	      Objects.requireNonNull(defaults);
-    	      this.url = defaults.url;
         }
 
-        @CustomType.Setter
-        public Builder url(String url) {
-            if (url == null) {
-              throw new MissingRequiredPropertyException("GetNotificationsIntegrationWebhookTarget", "url");
-            }
-            this.url = url;
-            return this;
-        }
         public GetNotificationsIntegrationWebhookTarget build() {
             final var _resultValue = new GetNotificationsIntegrationWebhookTarget();
-            _resultValue.url = url;
             return _resultValue;
         }
     }
