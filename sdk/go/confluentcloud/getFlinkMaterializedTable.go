@@ -32,17 +32,17 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			example, err := confluentcloud.GetFlinkMaterializedTable(ctx, &confluentcloud.LookupFlinkMaterializedTableArgs{
-//				Organization: confluentcloud.GetFlinkMaterializedTableOrganization{
+//				Organization: &confluentcloud.GetFlinkMaterializedTableOrganization{
 //					Id: main.Id,
 //				},
-//				Environment: confluentcloud.GetFlinkMaterializedTableEnvironment{
+//				Environment: &confluentcloud.GetFlinkMaterializedTableEnvironment{
 //					Id: staging.Id,
 //				},
-//				ComputePool: confluentcloud.GetFlinkMaterializedTableComputePool{
+//				ComputePool: &confluentcloud.GetFlinkMaterializedTableComputePool{
 //					Id: exampleConfluentFlinkComputePool.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(mainConfluentFlinkRegion.RestEndpoint),
-//				Credentials: confluentcloud.GetFlinkMaterializedTableCredentials{
+//				Credentials: &confluentcloud.GetFlinkMaterializedTableCredentials{
 //					Key:    flink.Id,
 //					Secret: flink.Secret,
 //				},

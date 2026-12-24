@@ -32,11 +32,11 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			_, err := confluentcloud.GetSchemaRegistryKek(ctx, &confluentcloud.LookupSchemaRegistryKekArgs{
-//				SchemaRegistryCluster: confluentcloud.GetSchemaRegistryKekSchemaRegistryCluster{
+//				SchemaRegistryCluster: &confluentcloud.GetSchemaRegistryKekSchemaRegistryCluster{
 //					Id: essentials.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(essentials.RestEndpoint),
-//				Credentials: confluentcloud.GetSchemaRegistryKekCredentials{
+//				Credentials: &confluentcloud.GetSchemaRegistryKekCredentials{
 //					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
 //					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},

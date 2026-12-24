@@ -32,20 +32,20 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			main, err := confluentcloud.GetFlinkConnection(ctx, &confluentcloud.LookupFlinkConnectionArgs{
-//				Organization: confluentcloud.GetFlinkConnectionOrganization{
+//				Organization: &confluentcloud.GetFlinkConnectionOrganization{
 //					Id: mainConfluentOrganization.Id,
 //				},
-//				Environment: confluentcloud.GetFlinkConnectionEnvironment{
+//				Environment: &confluentcloud.GetFlinkConnectionEnvironment{
 //					Id: staging.Id,
 //				},
-//				ComputePool: confluentcloud.GetFlinkConnectionComputePool{
+//				ComputePool: &confluentcloud.GetFlinkConnectionComputePool{
 //					Id: example.Id,
 //				},
-//				Principal: confluentcloud.GetFlinkConnectionPrincipal{
+//				Principal: &confluentcloud.GetFlinkConnectionPrincipal{
 //					Id: app_manager_flink.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(mainConfluentFlinkRegion.RestEndpoint),
-//				Credentials: confluentcloud.GetFlinkConnectionCredentials{
+//				Credentials: &confluentcloud.GetFlinkConnectionCredentials{
 //					Key:    env_admin_flink_api_key.Id,
 //					Secret: env_admin_flink_api_key.Secret,
 //				},

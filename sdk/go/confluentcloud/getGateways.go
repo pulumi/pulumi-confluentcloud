@@ -41,7 +41,7 @@ import (
 //				Environment: confluentcloud.GetGatewaysEnvironment{
 //					Id: "env-123abc",
 //				},
-//				Filter: confluentcloud.GetGatewaysFilter{
+//				Filter: &confluentcloud.GetGatewaysFilter{
 //					GatewayTypes: []string{
 //						"AwsIngressPrivateLink",
 //					},
@@ -57,7 +57,7 @@ import (
 //				Environment: confluentcloud.GetGatewaysEnvironment{
 //					Id: "env-123abc",
 //				},
-//				Filter: confluentcloud.GetGatewaysFilter{
+//				Filter: &confluentcloud.GetGatewaysFilter{
 //					Regions: []string{
 //						"us-east-1",
 //					},

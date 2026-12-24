@@ -39,7 +39,7 @@ import (
 //					Id: stagingConfluentKafkaCluster.Id,
 //				},
 //				Id: "tci-abc123",
-//				Credentials: confluentcloud.GetCatalogIntegrationCredentials{
+//				Credentials: &confluentcloud.GetCatalogIntegrationCredentials{
 //					Key:    env_admin_tableflow_api_key.Id,
 //					Secret: env_admin_tableflow_api_key.Secret,
 //				},

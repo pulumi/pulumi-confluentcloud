@@ -10802,7 +10802,7 @@ class TransitGatewayAttachmentNetworkArgs:
 
 
 class GetAccessPointEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Access Point belongs to, for example, `env-123abc`.
     """
@@ -10810,39 +10810,39 @@ class GetAccessPointEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetAccessPointEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Access Point belongs to, for example, `env-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Access Point belongs to, for example, `env-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Access Point belongs to, for example, `env-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetAccessPointGcpEgressPrivateServiceConnectEndpointArgsDict(TypedDict):
-    private_service_connect_endpoint_connection_id: _builtins.str
+    private_service_connect_endpoint_connection_id: pulumi.Input[_builtins.str]
     """
     (Required String) Connection ID of the Private Service Connect Endpoint that is connected to the endpoint target.
     """
-    private_service_connect_endpoint_ip_address: _builtins.str
+    private_service_connect_endpoint_ip_address: pulumi.Input[_builtins.str]
     """
     (Required String) IP address of the Private Service Connect Endpoint that is connected to the endpoint target.
     """
-    private_service_connect_endpoint_name: _builtins.str
+    private_service_connect_endpoint_name: pulumi.Input[_builtins.str]
     """
     (Required String) Name of the Private Service Connect Endpoint that is connected to the endpoint target.
     """
-    private_service_connect_endpoint_target: _builtins.str
+    private_service_connect_endpoint_target: pulumi.Input[_builtins.str]
     """
     (Required String) URI of the service attachment for the published service that the Private Service Connect Endpoint connects to, or "all-google-apis" for global Google APIs.
     """
@@ -10850,15 +10850,15 @@ class GetAccessPointGcpEgressPrivateServiceConnectEndpointArgsDict(TypedDict):
 @pulumi.input_type
 class GetAccessPointGcpEgressPrivateServiceConnectEndpointArgs:
     def __init__(__self__, *,
-                 private_service_connect_endpoint_connection_id: _builtins.str,
-                 private_service_connect_endpoint_ip_address: _builtins.str,
-                 private_service_connect_endpoint_name: _builtins.str,
-                 private_service_connect_endpoint_target: _builtins.str):
+                 private_service_connect_endpoint_connection_id: pulumi.Input[_builtins.str],
+                 private_service_connect_endpoint_ip_address: pulumi.Input[_builtins.str],
+                 private_service_connect_endpoint_name: pulumi.Input[_builtins.str],
+                 private_service_connect_endpoint_target: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str private_service_connect_endpoint_connection_id: (Required String) Connection ID of the Private Service Connect Endpoint that is connected to the endpoint target.
-        :param _builtins.str private_service_connect_endpoint_ip_address: (Required String) IP address of the Private Service Connect Endpoint that is connected to the endpoint target.
-        :param _builtins.str private_service_connect_endpoint_name: (Required String) Name of the Private Service Connect Endpoint that is connected to the endpoint target.
-        :param _builtins.str private_service_connect_endpoint_target: (Required String) URI of the service attachment for the published service that the Private Service Connect Endpoint connects to, or "all-google-apis" for global Google APIs.
+        :param pulumi.Input[_builtins.str] private_service_connect_endpoint_connection_id: (Required String) Connection ID of the Private Service Connect Endpoint that is connected to the endpoint target.
+        :param pulumi.Input[_builtins.str] private_service_connect_endpoint_ip_address: (Required String) IP address of the Private Service Connect Endpoint that is connected to the endpoint target.
+        :param pulumi.Input[_builtins.str] private_service_connect_endpoint_name: (Required String) Name of the Private Service Connect Endpoint that is connected to the endpoint target.
+        :param pulumi.Input[_builtins.str] private_service_connect_endpoint_target: (Required String) URI of the service attachment for the published service that the Private Service Connect Endpoint connects to, or "all-google-apis" for global Google APIs.
         """
         pulumi.set(__self__, "private_service_connect_endpoint_connection_id", private_service_connect_endpoint_connection_id)
         pulumi.set(__self__, "private_service_connect_endpoint_ip_address", private_service_connect_endpoint_ip_address)
@@ -10867,59 +10867,59 @@ class GetAccessPointGcpEgressPrivateServiceConnectEndpointArgs:
 
     @_builtins.property
     @pulumi.getter(name="privateServiceConnectEndpointConnectionId")
-    def private_service_connect_endpoint_connection_id(self) -> _builtins.str:
+    def private_service_connect_endpoint_connection_id(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) Connection ID of the Private Service Connect Endpoint that is connected to the endpoint target.
         """
         return pulumi.get(self, "private_service_connect_endpoint_connection_id")
 
     @private_service_connect_endpoint_connection_id.setter
-    def private_service_connect_endpoint_connection_id(self, value: _builtins.str):
+    def private_service_connect_endpoint_connection_id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "private_service_connect_endpoint_connection_id", value)
 
     @_builtins.property
     @pulumi.getter(name="privateServiceConnectEndpointIpAddress")
-    def private_service_connect_endpoint_ip_address(self) -> _builtins.str:
+    def private_service_connect_endpoint_ip_address(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) IP address of the Private Service Connect Endpoint that is connected to the endpoint target.
         """
         return pulumi.get(self, "private_service_connect_endpoint_ip_address")
 
     @private_service_connect_endpoint_ip_address.setter
-    def private_service_connect_endpoint_ip_address(self, value: _builtins.str):
+    def private_service_connect_endpoint_ip_address(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "private_service_connect_endpoint_ip_address", value)
 
     @_builtins.property
     @pulumi.getter(name="privateServiceConnectEndpointName")
-    def private_service_connect_endpoint_name(self) -> _builtins.str:
+    def private_service_connect_endpoint_name(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) Name of the Private Service Connect Endpoint that is connected to the endpoint target.
         """
         return pulumi.get(self, "private_service_connect_endpoint_name")
 
     @private_service_connect_endpoint_name.setter
-    def private_service_connect_endpoint_name(self, value: _builtins.str):
+    def private_service_connect_endpoint_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "private_service_connect_endpoint_name", value)
 
     @_builtins.property
     @pulumi.getter(name="privateServiceConnectEndpointTarget")
-    def private_service_connect_endpoint_target(self) -> _builtins.str:
+    def private_service_connect_endpoint_target(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) URI of the service attachment for the published service that the Private Service Connect Endpoint connects to, or "all-google-apis" for global Google APIs.
         """
         return pulumi.get(self, "private_service_connect_endpoint_target")
 
     @private_service_connect_endpoint_target.setter
-    def private_service_connect_endpoint_target(self, value: _builtins.str):
+    def private_service_connect_endpoint_target(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "private_service_connect_endpoint_target", value)
 
 
 class GetBusinessMetadataBindingCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
 
@@ -10929,11 +10929,11 @@ class GetBusinessMetadataBindingCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetBusinessMetadataBindingCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
                
                > **Note:** A Schema Registry API key consists of a key and a secret. Schema Registry API keys are required to interact with Schema Registry clusters in Confluent Cloud. Each Schema Registry API key is valid for one specific Schema Registry cluster.
         """
@@ -10942,19 +10942,19 @@ class GetBusinessMetadataBindingCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
 
@@ -10963,12 +10963,12 @@ class GetBusinessMetadataBindingCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetBusinessMetadataBindingSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -10976,31 +10976,31 @@ class GetBusinessMetadataBindingSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetBusinessMetadataBindingSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetBusinessMetadataCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -11008,42 +11008,42 @@ class GetBusinessMetadataCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetBusinessMetadataCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetBusinessMetadataSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -11051,31 +11051,31 @@ class GetBusinessMetadataSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetBusinessMetadataSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetCatalogIntegrationCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Tableflow API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Tableflow API Secret.
 
@@ -11087,11 +11087,11 @@ class GetCatalogIntegrationCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetCatalogIntegrationCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Tableflow API Key.
-        :param _builtins.str secret: The Tableflow API Secret.
+        :param pulumi.Input[_builtins.str] key: The Tableflow API Key.
+        :param pulumi.Input[_builtins.str] secret: The Tableflow API Secret.
                
                > **Note:** A Tableflow API key consists of a key and a secret. Tableflow API keys are required to interact with Catalog Integrations in Confluent Cloud.
                
@@ -11102,19 +11102,19 @@ class GetCatalogIntegrationCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Tableflow API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Tableflow API Secret.
 
@@ -11125,12 +11125,12 @@ class GetCatalogIntegrationCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetCatalogIntegrationEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment, for example, `env-abc123`.
     """
@@ -11138,27 +11138,27 @@ class GetCatalogIntegrationEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetCatalogIntegrationEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetCatalogIntegrationKafkaClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Kafka cluster, for example, `lkc-abc123`.
     """
@@ -11166,27 +11166,27 @@ class GetCatalogIntegrationKafkaClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetCatalogIntegrationKafkaClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Kafka cluster, for example, `lkc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetCertificatePoolCertificateAuthorityArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Certificate Authority for this Certificate Pool, for example, `op-123abc`.
     """
@@ -11194,31 +11194,31 @@ class GetCertificatePoolCertificateAuthorityArgsDict(TypedDict):
 @pulumi.input_type
 class GetCertificatePoolCertificateAuthorityArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Certificate Authority for this Certificate Pool, for example, `op-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Certificate Authority for this Certificate Pool, for example, `op-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Certificate Authority for this Certificate Pool, for example, `op-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetClusterLinkCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Kafka API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Kafka API Secret.
 
@@ -11230,11 +11230,11 @@ class GetClusterLinkCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetClusterLinkCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Kafka API Key.
-        :param _builtins.str secret: The Kafka API Secret.
+        :param pulumi.Input[_builtins.str] key: The Kafka API Key.
+        :param pulumi.Input[_builtins.str] secret: The Kafka API Secret.
                
                > **Note:** A Kafka API key consists of a key and a secret. Kafka API keys are required to interact with Kafka clusters in Confluent Cloud. Each Kafka API key is valid for one specific Kafka cluster.
                
@@ -11245,19 +11245,19 @@ class GetClusterLinkCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Kafka API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Kafka API Secret.
 
@@ -11268,12 +11268,12 @@ class GetClusterLinkCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetClusterLinkKafkaClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Kafka cluster to query for the Cluster Link, for example, `lkc-abc123`.
     """
@@ -11281,27 +11281,27 @@ class GetClusterLinkKafkaClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetClusterLinkKafkaClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Kafka cluster to query for the Cluster Link, for example, `lkc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Kafka cluster to query for the Cluster Link, for example, `lkc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Kafka cluster to query for the Cluster Link, for example, `lkc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetConnectArtifactEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Connect Artifact belongs to.
     """
@@ -11309,27 +11309,27 @@ class GetConnectArtifactEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetConnectArtifactEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Connect Artifact belongs to.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Connect Artifact belongs to.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Connect Artifact belongs to.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetDnsForwarderEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the DNS Forwarder belongs to, for example, `env-xyz456`.
     """
@@ -11337,27 +11337,27 @@ class GetDnsForwarderEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetDnsForwarderEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the DNS Forwarder belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the DNS Forwarder belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the DNS Forwarder belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetDnsRecordEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the DNS Record belongs to, for example, `env-123abc`.
     """
@@ -11365,47 +11365,47 @@ class GetDnsRecordEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetDnsRecordEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the DNS Record belongs to, for example, `env-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the DNS Record belongs to, for example, `env-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the DNS Record belongs to, for example, `env-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetEndpointFilterArgsDict(TypedDict):
-    environment: 'GetEndpointFilterEnvironmentArgsDict'
+    environment: pulumi.Input['GetEndpointFilterEnvironmentArgsDict']
     """
     (Computed Configuration Block) supports the following:
     """
-    service: _builtins.str
+    service: pulumi.Input[_builtins.str]
     """
     The Confluent Cloud service. Accepted values are: `KAFKA`, `SCHEMA_REGISTRY`, `FLINK`.
     """
-    cloud: NotRequired[_builtins.str]
+    cloud: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The cloud service provider. Accepted values are: `AWS`, `GCP`, `AZURE`.
     """
-    is_private: NotRequired[_builtins.bool]
+    is_private: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     Whether the endpoint is private (true) or public (false).
     """
-    region: NotRequired[_builtins.str]
+    region: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The cloud service provider region in which the resource is located, for example, `us-west-2`.
     """
-    resource: NotRequired[_builtins.str]
+    resource: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The resource associated with the endpoint. The resource can be one of Kafka Cluster ID (example: `lkc-12345`), or Schema Registry Cluster ID (example: `lsrc-12345`). May be omitted if not associated with a resource.
     """
@@ -11413,19 +11413,19 @@ class GetEndpointFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetEndpointFilterArgs:
     def __init__(__self__, *,
-                 environment: 'GetEndpointFilterEnvironmentArgs',
-                 service: _builtins.str,
-                 cloud: Optional[_builtins.str] = None,
-                 is_private: Optional[_builtins.bool] = None,
-                 region: Optional[_builtins.str] = None,
-                 resource: Optional[_builtins.str] = None):
+                 environment: pulumi.Input['GetEndpointFilterEnvironmentArgs'],
+                 service: pulumi.Input[_builtins.str],
+                 cloud: pulumi.Input[Optional[_builtins.str]] = None,
+                 is_private: pulumi.Input[Optional[_builtins.bool]] = None,
+                 region: pulumi.Input[Optional[_builtins.str]] = None,
+                 resource: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param 'GetEndpointFilterEnvironmentArgs' environment: (Computed Configuration Block) supports the following:
-        :param _builtins.str service: The Confluent Cloud service. Accepted values are: `KAFKA`, `SCHEMA_REGISTRY`, `FLINK`.
-        :param _builtins.str cloud: The cloud service provider. Accepted values are: `AWS`, `GCP`, `AZURE`.
-        :param _builtins.bool is_private: Whether the endpoint is private (true) or public (false).
-        :param _builtins.str region: The cloud service provider region in which the resource is located, for example, `us-west-2`.
-        :param _builtins.str resource: The resource associated with the endpoint. The resource can be one of Kafka Cluster ID (example: `lkc-12345`), or Schema Registry Cluster ID (example: `lsrc-12345`). May be omitted if not associated with a resource.
+        :param pulumi.Input['GetEndpointFilterEnvironmentArgs'] environment: (Computed Configuration Block) supports the following:
+        :param pulumi.Input[_builtins.str] service: The Confluent Cloud service. Accepted values are: `KAFKA`, `SCHEMA_REGISTRY`, `FLINK`.
+        :param pulumi.Input[_builtins.str] cloud: The cloud service provider. Accepted values are: `AWS`, `GCP`, `AZURE`.
+        :param pulumi.Input[_builtins.bool] is_private: Whether the endpoint is private (true) or public (false).
+        :param pulumi.Input[_builtins.str] region: The cloud service provider region in which the resource is located, for example, `us-west-2`.
+        :param pulumi.Input[_builtins.str] resource: The resource associated with the endpoint. The resource can be one of Kafka Cluster ID (example: `lkc-12345`), or Schema Registry Cluster ID (example: `lsrc-12345`). May be omitted if not associated with a resource.
         """
         pulumi.set(__self__, "environment", environment)
         pulumi.set(__self__, "service", service)
@@ -11440,79 +11440,79 @@ class GetEndpointFilterArgs:
 
     @_builtins.property
     @pulumi.getter
-    def environment(self) -> 'GetEndpointFilterEnvironmentArgs':
+    def environment(self) -> pulumi.Input['GetEndpointFilterEnvironmentArgs']:
         """
         (Computed Configuration Block) supports the following:
         """
         return pulumi.get(self, "environment")
 
     @environment.setter
-    def environment(self, value: 'GetEndpointFilterEnvironmentArgs'):
+    def environment(self, value: pulumi.Input['GetEndpointFilterEnvironmentArgs']):
         pulumi.set(self, "environment", value)
 
     @_builtins.property
     @pulumi.getter
-    def service(self) -> _builtins.str:
+    def service(self) -> pulumi.Input[_builtins.str]:
         """
         The Confluent Cloud service. Accepted values are: `KAFKA`, `SCHEMA_REGISTRY`, `FLINK`.
         """
         return pulumi.get(self, "service")
 
     @service.setter
-    def service(self, value: _builtins.str):
+    def service(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "service", value)
 
     @_builtins.property
     @pulumi.getter
-    def cloud(self) -> Optional[_builtins.str]:
+    def cloud(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The cloud service provider. Accepted values are: `AWS`, `GCP`, `AZURE`.
         """
         return pulumi.get(self, "cloud")
 
     @cloud.setter
-    def cloud(self, value: Optional[_builtins.str]):
+    def cloud(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cloud", value)
 
     @_builtins.property
     @pulumi.getter(name="isPrivate")
-    def is_private(self) -> Optional[_builtins.bool]:
+    def is_private(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         Whether the endpoint is private (true) or public (false).
         """
         return pulumi.get(self, "is_private")
 
     @is_private.setter
-    def is_private(self, value: Optional[_builtins.bool]):
+    def is_private(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "is_private", value)
 
     @_builtins.property
     @pulumi.getter
-    def region(self) -> Optional[_builtins.str]:
+    def region(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The cloud service provider region in which the resource is located, for example, `us-west-2`.
         """
         return pulumi.get(self, "region")
 
     @region.setter
-    def region(self, value: Optional[_builtins.str]):
+    def region(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "region", value)
 
     @_builtins.property
     @pulumi.getter
-    def resource(self) -> Optional[_builtins.str]:
+    def resource(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The resource associated with the endpoint. The resource can be one of Kafka Cluster ID (example: `lkc-12345`), or Schema Registry Cluster ID (example: `lsrc-12345`). May be omitted if not associated with a resource.
         """
         return pulumi.get(self, "resource")
 
     @resource.setter
-    def resource(self, value: Optional[_builtins.str]):
+    def resource(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "resource", value)
 
 
 class GetEndpointFilterEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Endpoint belongs to, for example, `env-123abc`.
     """
@@ -11520,27 +11520,27 @@ class GetEndpointFilterEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetEndpointFilterEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Endpoint belongs to, for example, `env-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Endpoint belongs to, for example, `env-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Endpoint belongs to, for example, `env-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkArtifactEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Flink Artifact belongs to, for example, `env-xyz456`.
     """
@@ -11548,27 +11548,27 @@ class GetFlinkArtifactEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkArtifactEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Flink Artifact belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Flink Artifact belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Flink Artifact belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkComputePoolEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Flink Compute Pool belongs to, for example, `env-xyz456`.
 
@@ -11578,9 +11578,9 @@ class GetFlinkComputePoolEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkComputePoolEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Flink Compute Pool belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Flink Compute Pool belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -11588,7 +11588,7 @@ class GetFlinkComputePoolEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Flink Compute Pool belongs to, for example, `env-xyz456`.
 
@@ -11597,12 +11597,12 @@ class GetFlinkComputePoolEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkConnectionComputePoolArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
     """
@@ -11610,31 +11610,31 @@ class GetFlinkConnectionComputePoolArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkConnectionComputePoolArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkConnectionCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Flink API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Flink API Secret.
 
@@ -11658,11 +11658,11 @@ class GetFlinkConnectionCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkConnectionCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Flink API Key.
-        :param _builtins.str secret: The Flink API Secret.
+        :param pulumi.Input[_builtins.str] key: The Flink API Key.
+        :param pulumi.Input[_builtins.str] secret: The Flink API Secret.
                
                > **Note:** A Flink API key consists of a key and a secret. Flink API keys are required to interact with Flink Connections in Confluent Cloud. Each Flink API key is valid for one specific Flink Region.
                
@@ -11685,19 +11685,19 @@ class GetFlinkConnectionCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Flink API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Flink API Secret.
 
@@ -11720,12 +11720,12 @@ class GetFlinkConnectionCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetFlinkConnectionEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment, for example, `env-abc123`.
     """
@@ -11733,27 +11733,27 @@ class GetFlinkConnectionEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkConnectionEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkConnectionOrganizationArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
     """
@@ -11761,27 +11761,27 @@ class GetFlinkConnectionOrganizationArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkConnectionOrganizationArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkConnectionPrincipalArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Principal the Flink Connection runs as, for example, `sa-abc123`.
     """
@@ -11789,27 +11789,27 @@ class GetFlinkConnectionPrincipalArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkConnectionPrincipalArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Principal the Flink Connection runs as, for example, `sa-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Principal the Flink Connection runs as, for example, `sa-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Principal the Flink Connection runs as, for example, `sa-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkMaterializedTableComputePoolArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
     """
@@ -11817,31 +11817,31 @@ class GetFlinkMaterializedTableComputePoolArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkMaterializedTableComputePoolArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Flink Compute Pool, for example, `lfcp-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkMaterializedTableCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Flink API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Flink API Secret.
 
@@ -11865,11 +11865,11 @@ class GetFlinkMaterializedTableCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkMaterializedTableCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Flink API Key.
-        :param _builtins.str secret: The Flink API Secret.
+        :param pulumi.Input[_builtins.str] key: The Flink API Key.
+        :param pulumi.Input[_builtins.str] secret: The Flink API Secret.
                
                > **Note:** A Flink API key consists of a key and a secret. Flink API keys are required to interact with Flink Materialized Tables in Confluent Cloud. Each Flink API key is valid for one specific Flink Region.
                
@@ -11892,19 +11892,19 @@ class GetFlinkMaterializedTableCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Flink API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Flink API Secret.
 
@@ -11927,12 +11927,12 @@ class GetFlinkMaterializedTableCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetFlinkMaterializedTableEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment, for example, `env-abc123`.
     """
@@ -11940,27 +11940,27 @@ class GetFlinkMaterializedTableEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkMaterializedTableEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkMaterializedTableOrganizationArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
     """
@@ -11968,27 +11968,27 @@ class GetFlinkMaterializedTableOrganizationArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkMaterializedTableOrganizationArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Organization, for example, `1111aaaa-11aa-11aa-11aa-111111aaaaaa`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetFlinkMaterializedTablePrincipalArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Principal the Flink Materialized Table runs as, for example, `sa-abc123`.
     """
@@ -11996,27 +11996,27 @@ class GetFlinkMaterializedTablePrincipalArgsDict(TypedDict):
 @pulumi.input_type
 class GetFlinkMaterializedTablePrincipalArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Principal the Flink Materialized Table runs as, for example, `sa-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Principal the Flink Materialized Table runs as, for example, `sa-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Principal the Flink Materialized Table runs as, for example, `sa-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetGatewayEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Gateway belongs to, for example, `env-123abc`.
     """
@@ -12024,27 +12024,27 @@ class GetGatewayEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetGatewayEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Gateway belongs to, for example, `env-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Gateway belongs to, for example, `env-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Gateway belongs to, for example, `env-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetGatewaysEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Gateways belong to, for example, `env-123abc`.
     """
@@ -12052,43 +12052,43 @@ class GetGatewaysEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetGatewaysEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Gateways belong to, for example, `env-123abc`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Gateways belong to, for example, `env-123abc`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Gateways belong to, for example, `env-123abc`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetGatewaysFilterArgsDict(TypedDict):
-    display_names: NotRequired[Sequence[_builtins.str]]
+    display_names: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter the results by exact match for spec.display_name. Pass multiple times to see results matching any of the values, for example, `["prod-gateway-ingress-use1", "prod-gateway-ingress-use2"]`.
     """
-    gateway_types: NotRequired[Sequence[_builtins.str]]
+    gateway_types: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter the results by exact match for gateway_type. Pass multiple times to see results matching any of the values. Valid values are: `AwsEgressPrivateLink`, `AwsIngressPrivateLink`, `AwsPeering`, `AwsPrivateNetworkInterface`, `AzureEgressPrivateLink`, `AzureIngressPrivateLink`, `AzurePeering`, `GcpEgressPrivateServiceConnect`, `GcpIngressPrivateServiceConnect`, `GcpPeering`.
     """
-    ids: NotRequired[Sequence[_builtins.str]]
+    ids: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter the results by exact match for id. Pass multiple times to see results matching any of the values, for example, `["gw-abc123", "gw-def456"]`.
     """
-    phases: NotRequired[Sequence[_builtins.str]]
+    phases: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter the results by exact match for status.phase. Pass multiple times to see results matching any of the values. Valid values are: `CREATED`, `PROVISIONING`, `READY`, `FAILED`, `DEPROVISIONING`, `EXPIRED`.
     """
-    regions: NotRequired[Sequence[_builtins.str]]
+    regions: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter the results by exact match for spec.config.region. Pass multiple times to see results matching any of the values, for example, `["us-east-1", "us-west-2"]`.
     """
@@ -12096,17 +12096,17 @@ class GetGatewaysFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetGatewaysFilterArgs:
     def __init__(__self__, *,
-                 display_names: Optional[Sequence[_builtins.str]] = None,
-                 gateway_types: Optional[Sequence[_builtins.str]] = None,
-                 ids: Optional[Sequence[_builtins.str]] = None,
-                 phases: Optional[Sequence[_builtins.str]] = None,
-                 regions: Optional[Sequence[_builtins.str]] = None):
+                 display_names: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 gateway_types: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 ids: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 phases: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 regions: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] display_names: Filter the results by exact match for spec.display_name. Pass multiple times to see results matching any of the values, for example, `["prod-gateway-ingress-use1", "prod-gateway-ingress-use2"]`.
-        :param Sequence[_builtins.str] gateway_types: Filter the results by exact match for gateway_type. Pass multiple times to see results matching any of the values. Valid values are: `AwsEgressPrivateLink`, `AwsIngressPrivateLink`, `AwsPeering`, `AwsPrivateNetworkInterface`, `AzureEgressPrivateLink`, `AzureIngressPrivateLink`, `AzurePeering`, `GcpEgressPrivateServiceConnect`, `GcpIngressPrivateServiceConnect`, `GcpPeering`.
-        :param Sequence[_builtins.str] ids: Filter the results by exact match for id. Pass multiple times to see results matching any of the values, for example, `["gw-abc123", "gw-def456"]`.
-        :param Sequence[_builtins.str] phases: Filter the results by exact match for status.phase. Pass multiple times to see results matching any of the values. Valid values are: `CREATED`, `PROVISIONING`, `READY`, `FAILED`, `DEPROVISIONING`, `EXPIRED`.
-        :param Sequence[_builtins.str] regions: Filter the results by exact match for spec.config.region. Pass multiple times to see results matching any of the values, for example, `["us-east-1", "us-west-2"]`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] display_names: Filter the results by exact match for spec.display_name. Pass multiple times to see results matching any of the values, for example, `["prod-gateway-ingress-use1", "prod-gateway-ingress-use2"]`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] gateway_types: Filter the results by exact match for gateway_type. Pass multiple times to see results matching any of the values. Valid values are: `AwsEgressPrivateLink`, `AwsIngressPrivateLink`, `AwsPeering`, `AwsPrivateNetworkInterface`, `AzureEgressPrivateLink`, `AzureIngressPrivateLink`, `AzurePeering`, `GcpEgressPrivateServiceConnect`, `GcpIngressPrivateServiceConnect`, `GcpPeering`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] ids: Filter the results by exact match for id. Pass multiple times to see results matching any of the values, for example, `["gw-abc123", "gw-def456"]`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] phases: Filter the results by exact match for status.phase. Pass multiple times to see results matching any of the values. Valid values are: `CREATED`, `PROVISIONING`, `READY`, `FAILED`, `DEPROVISIONING`, `EXPIRED`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] regions: Filter the results by exact match for spec.config.region. Pass multiple times to see results matching any of the values, for example, `["us-east-1", "us-west-2"]`.
         """
         if display_names is not None:
             pulumi.set(__self__, "display_names", display_names)
@@ -12121,67 +12121,67 @@ class GetGatewaysFilterArgs:
 
     @_builtins.property
     @pulumi.getter(name="displayNames")
-    def display_names(self) -> Optional[Sequence[_builtins.str]]:
+    def display_names(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter the results by exact match for spec.display_name. Pass multiple times to see results matching any of the values, for example, `["prod-gateway-ingress-use1", "prod-gateway-ingress-use2"]`.
         """
         return pulumi.get(self, "display_names")
 
     @display_names.setter
-    def display_names(self, value: Optional[Sequence[_builtins.str]]):
+    def display_names(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "display_names", value)
 
     @_builtins.property
     @pulumi.getter(name="gatewayTypes")
-    def gateway_types(self) -> Optional[Sequence[_builtins.str]]:
+    def gateway_types(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter the results by exact match for gateway_type. Pass multiple times to see results matching any of the values. Valid values are: `AwsEgressPrivateLink`, `AwsIngressPrivateLink`, `AwsPeering`, `AwsPrivateNetworkInterface`, `AzureEgressPrivateLink`, `AzureIngressPrivateLink`, `AzurePeering`, `GcpEgressPrivateServiceConnect`, `GcpIngressPrivateServiceConnect`, `GcpPeering`.
         """
         return pulumi.get(self, "gateway_types")
 
     @gateway_types.setter
-    def gateway_types(self, value: Optional[Sequence[_builtins.str]]):
+    def gateway_types(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "gateway_types", value)
 
     @_builtins.property
     @pulumi.getter
-    def ids(self) -> Optional[Sequence[_builtins.str]]:
+    def ids(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter the results by exact match for id. Pass multiple times to see results matching any of the values, for example, `["gw-abc123", "gw-def456"]`.
         """
         return pulumi.get(self, "ids")
 
     @ids.setter
-    def ids(self, value: Optional[Sequence[_builtins.str]]):
+    def ids(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "ids", value)
 
     @_builtins.property
     @pulumi.getter
-    def phases(self) -> Optional[Sequence[_builtins.str]]:
+    def phases(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter the results by exact match for status.phase. Pass multiple times to see results matching any of the values. Valid values are: `CREATED`, `PROVISIONING`, `READY`, `FAILED`, `DEPROVISIONING`, `EXPIRED`.
         """
         return pulumi.get(self, "phases")
 
     @phases.setter
-    def phases(self, value: Optional[Sequence[_builtins.str]]):
+    def phases(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "phases", value)
 
     @_builtins.property
     @pulumi.getter
-    def regions(self) -> Optional[Sequence[_builtins.str]]:
+    def regions(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter the results by exact match for spec.config.region. Pass multiple times to see results matching any of the values, for example, `["us-east-1", "us-west-2"]`.
         """
         return pulumi.get(self, "regions")
 
     @regions.setter
-    def regions(self, value: Optional[Sequence[_builtins.str]]):
+    def regions(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "regions", value)
 
 
 class GetIdentityPoolIdentityProviderArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Identity Provider associated with the Identity Pool, for example, `op-abc123`.
 
@@ -12191,9 +12191,9 @@ class GetIdentityPoolIdentityProviderArgsDict(TypedDict):
 @pulumi.input_type
 class GetIdentityPoolIdentityProviderArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Identity Provider associated with the Identity Pool, for example, `op-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Identity Provider associated with the Identity Pool, for example, `op-abc123`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12201,7 +12201,7 @@ class GetIdentityPoolIdentityProviderArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Identity Provider associated with the Identity Pool, for example, `op-abc123`.
 
@@ -12210,24 +12210,24 @@ class GetIdentityPoolIdentityProviderArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetIpAddressesFilterArgsDict(TypedDict):
-    address_types: NotRequired[Sequence[_builtins.str]]
+    address_types: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of address types to filter by. Accepted values are: `EGRESS`, `INGRESS`.
     """
-    clouds: NotRequired[Sequence[_builtins.str]]
+    clouds: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of clouds to filter by. Accepted values are: `AWS`, `AZURE`, and `GCP`.
     """
-    regions: NotRequired[Sequence[_builtins.str]]
+    regions: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of regions to filter by.
     """
-    services: NotRequired[Sequence[_builtins.str]]
+    services: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of services to filter by. Accepted values are: `CONNECT`, `KAFKA`.
     """
@@ -12235,15 +12235,15 @@ class GetIpAddressesFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetIpAddressesFilterArgs:
     def __init__(__self__, *,
-                 address_types: Optional[Sequence[_builtins.str]] = None,
-                 clouds: Optional[Sequence[_builtins.str]] = None,
-                 regions: Optional[Sequence[_builtins.str]] = None,
-                 services: Optional[Sequence[_builtins.str]] = None):
+                 address_types: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 clouds: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 regions: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 services: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] address_types: A list of address types to filter by. Accepted values are: `EGRESS`, `INGRESS`.
-        :param Sequence[_builtins.str] clouds: A list of clouds to filter by. Accepted values are: `AWS`, `AZURE`, and `GCP`.
-        :param Sequence[_builtins.str] regions: A list of regions to filter by.
-        :param Sequence[_builtins.str] services: A list of services to filter by. Accepted values are: `CONNECT`, `KAFKA`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] address_types: A list of address types to filter by. Accepted values are: `EGRESS`, `INGRESS`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] clouds: A list of clouds to filter by. Accepted values are: `AWS`, `AZURE`, and `GCP`.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] regions: A list of regions to filter by.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] services: A list of services to filter by. Accepted values are: `CONNECT`, `KAFKA`.
         """
         if address_types is not None:
             pulumi.set(__self__, "address_types", address_types)
@@ -12256,55 +12256,55 @@ class GetIpAddressesFilterArgs:
 
     @_builtins.property
     @pulumi.getter(name="addressTypes")
-    def address_types(self) -> Optional[Sequence[_builtins.str]]:
+    def address_types(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of address types to filter by. Accepted values are: `EGRESS`, `INGRESS`.
         """
         return pulumi.get(self, "address_types")
 
     @address_types.setter
-    def address_types(self, value: Optional[Sequence[_builtins.str]]):
+    def address_types(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "address_types", value)
 
     @_builtins.property
     @pulumi.getter
-    def clouds(self) -> Optional[Sequence[_builtins.str]]:
+    def clouds(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of clouds to filter by. Accepted values are: `AWS`, `AZURE`, and `GCP`.
         """
         return pulumi.get(self, "clouds")
 
     @clouds.setter
-    def clouds(self, value: Optional[Sequence[_builtins.str]]):
+    def clouds(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "clouds", value)
 
     @_builtins.property
     @pulumi.getter
-    def regions(self) -> Optional[Sequence[_builtins.str]]:
+    def regions(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of regions to filter by.
         """
         return pulumi.get(self, "regions")
 
     @regions.setter
-    def regions(self, value: Optional[Sequence[_builtins.str]]):
+    def regions(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "regions", value)
 
     @_builtins.property
     @pulumi.getter
-    def services(self) -> Optional[Sequence[_builtins.str]]:
+    def services(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of services to filter by. Accepted values are: `CONNECT`, `KAFKA`.
         """
         return pulumi.get(self, "services")
 
     @services.setter
-    def services(self, value: Optional[Sequence[_builtins.str]]):
+    def services(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "services", value)
 
 
 class GetKafkaClusterBasicArgsDict(TypedDict):
-    max_ecku: _builtins.int
+    max_ecku: pulumi.Input[_builtins.int]
     """
     (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
     """
@@ -12312,35 +12312,35 @@ class GetKafkaClusterBasicArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterBasicArgs:
     def __init__(__self__, *,
-                 max_ecku: _builtins.int):
+                 max_ecku: pulumi.Input[_builtins.int]):
         """
-        :param _builtins.int max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
+        :param pulumi.Input[_builtins.int] max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         pulumi.set(__self__, "max_ecku", max_ecku)
 
     @_builtins.property
     @pulumi.getter(name="maxEcku")
-    def max_ecku(self) -> _builtins.int:
+    def max_ecku(self) -> pulumi.Input[_builtins.int]:
         """
         (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         return pulumi.get(self, "max_ecku")
 
     @max_ecku.setter
-    def max_ecku(self, value: _builtins.int):
+    def max_ecku(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "max_ecku", value)
 
 
 class GetKafkaClusterDedicatedArgsDict(TypedDict):
-    cku: _builtins.int
+    cku: pulumi.Input[_builtins.int]
     """
     (Required Number) The number of Confluent Kafka Units (CKUs) for Dedicated cluster types. The minimum number of CKUs for `SINGLE_ZONE` dedicated clusters is `1` whereas `MULTI_ZONE` dedicated clusters must have `2` CKUs or more.
     """
-    encryption_key: _builtins.str
+    encryption_key: pulumi.Input[_builtins.str]
     """
     The ID of the encryption key that is used to encrypt the data in the Kafka cluster.
     """
-    zones: Sequence[_builtins.str]
+    zones: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Required List of String) The list of zones the cluster is in.
     - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
@@ -12351,13 +12351,13 @@ class GetKafkaClusterDedicatedArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterDedicatedArgs:
     def __init__(__self__, *,
-                 cku: _builtins.int,
-                 encryption_key: _builtins.str,
-                 zones: Sequence[_builtins.str]):
+                 cku: pulumi.Input[_builtins.int],
+                 encryption_key: pulumi.Input[_builtins.str],
+                 zones: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.int cku: (Required Number) The number of Confluent Kafka Units (CKUs) for Dedicated cluster types. The minimum number of CKUs for `SINGLE_ZONE` dedicated clusters is `1` whereas `MULTI_ZONE` dedicated clusters must have `2` CKUs or more.
-        :param _builtins.str encryption_key: The ID of the encryption key that is used to encrypt the data in the Kafka cluster.
-        :param Sequence[_builtins.str] zones: (Required List of String) The list of zones the cluster is in.
+        :param pulumi.Input[_builtins.int] cku: (Required Number) The number of Confluent Kafka Units (CKUs) for Dedicated cluster types. The minimum number of CKUs for `SINGLE_ZONE` dedicated clusters is `1` whereas `MULTI_ZONE` dedicated clusters must have `2` CKUs or more.
+        :param pulumi.Input[_builtins.str] encryption_key: The ID of the encryption key that is used to encrypt the data in the Kafka cluster.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] zones: (Required List of String) The list of zones the cluster is in.
                - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
                - On GCP, zones are GCP [zones](https://cloud.google.com/compute/docs/regions-zones), for example, `us-central1-c`.
                - On Azure, zones are Confluent-chosen names (for example, `1`, `2`, `3`) since Azure does not have universal zone identifiers.
@@ -12368,31 +12368,31 @@ class GetKafkaClusterDedicatedArgs:
 
     @_builtins.property
     @pulumi.getter
-    def cku(self) -> _builtins.int:
+    def cku(self) -> pulumi.Input[_builtins.int]:
         """
         (Required Number) The number of Confluent Kafka Units (CKUs) for Dedicated cluster types. The minimum number of CKUs for `SINGLE_ZONE` dedicated clusters is `1` whereas `MULTI_ZONE` dedicated clusters must have `2` CKUs or more.
         """
         return pulumi.get(self, "cku")
 
     @cku.setter
-    def cku(self, value: _builtins.int):
+    def cku(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "cku", value)
 
     @_builtins.property
     @pulumi.getter(name="encryptionKey")
-    def encryption_key(self) -> _builtins.str:
+    def encryption_key(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the encryption key that is used to encrypt the data in the Kafka cluster.
         """
         return pulumi.get(self, "encryption_key")
 
     @encryption_key.setter
-    def encryption_key(self, value: _builtins.str):
+    def encryption_key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "encryption_key", value)
 
     @_builtins.property
     @pulumi.getter
-    def zones(self) -> Sequence[_builtins.str]:
+    def zones(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Required List of String) The list of zones the cluster is in.
         - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
@@ -12402,12 +12402,12 @@ class GetKafkaClusterDedicatedArgs:
         return pulumi.get(self, "zones")
 
     @zones.setter
-    def zones(self, value: Sequence[_builtins.str]):
+    def zones(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "zones", value)
 
 
 class GetKafkaClusterEnterpriseArgsDict(TypedDict):
-    max_ecku: _builtins.int
+    max_ecku: pulumi.Input[_builtins.int]
     """
     (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
     """
@@ -12415,27 +12415,27 @@ class GetKafkaClusterEnterpriseArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterEnterpriseArgs:
     def __init__(__self__, *,
-                 max_ecku: _builtins.int):
+                 max_ecku: pulumi.Input[_builtins.int]):
         """
-        :param _builtins.int max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
+        :param pulumi.Input[_builtins.int] max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         pulumi.set(__self__, "max_ecku", max_ecku)
 
     @_builtins.property
     @pulumi.getter(name="maxEcku")
-    def max_ecku(self) -> _builtins.int:
+    def max_ecku(self) -> pulumi.Input[_builtins.int]:
         """
         (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         return pulumi.get(self, "max_ecku")
 
     @max_ecku.setter
-    def max_ecku(self, value: _builtins.int):
+    def max_ecku(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "max_ecku", value)
 
 
 class GetKafkaClusterEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Kafka cluster belongs to, for example, `env-xyz456`.
 
@@ -12445,9 +12445,9 @@ class GetKafkaClusterEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Kafka cluster belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Kafka cluster belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12455,7 +12455,7 @@ class GetKafkaClusterEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Kafka cluster belongs to, for example, `env-xyz456`.
 
@@ -12464,16 +12464,16 @@ class GetKafkaClusterEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetKafkaClusterFreightArgsDict(TypedDict):
-    max_ecku: _builtins.int
+    max_ecku: pulumi.Input[_builtins.int]
     """
     (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
     """
-    zones: Sequence[_builtins.str]
+    zones: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Required List of String) The list of zones the cluster is in.
     - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
@@ -12484,11 +12484,11 @@ class GetKafkaClusterFreightArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterFreightArgs:
     def __init__(__self__, *,
-                 max_ecku: _builtins.int,
-                 zones: Sequence[_builtins.str]):
+                 max_ecku: pulumi.Input[_builtins.int],
+                 zones: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.int max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
-        :param Sequence[_builtins.str] zones: (Required List of String) The list of zones the cluster is in.
+        :param pulumi.Input[_builtins.int] max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] zones: (Required List of String) The list of zones the cluster is in.
                - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
                - On GCP, zones are GCP [zones](https://cloud.google.com/compute/docs/regions-zones), for example, `us-central1-c`.
                - On Azure, zones are Confluent-chosen names (for example, `1`, `2`, `3`) since Azure does not have universal zone identifiers.
@@ -12498,19 +12498,19 @@ class GetKafkaClusterFreightArgs:
 
     @_builtins.property
     @pulumi.getter(name="maxEcku")
-    def max_ecku(self) -> _builtins.int:
+    def max_ecku(self) -> pulumi.Input[_builtins.int]:
         """
         (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         return pulumi.get(self, "max_ecku")
 
     @max_ecku.setter
-    def max_ecku(self, value: _builtins.int):
+    def max_ecku(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "max_ecku", value)
 
     @_builtins.property
     @pulumi.getter
-    def zones(self) -> Sequence[_builtins.str]:
+    def zones(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Required List of String) The list of zones the cluster is in.
         - On AWS, zones are AWS [AZ IDs](https://docs.aws.amazon.com/ram/latest/userguide/working-with-az-ids.html), for example, `use1-az3`.
@@ -12520,12 +12520,12 @@ class GetKafkaClusterFreightArgs:
         return pulumi.get(self, "zones")
 
     @zones.setter
-    def zones(self, value: Sequence[_builtins.str]):
+    def zones(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "zones", value)
 
 
 class GetKafkaClusterStandardArgsDict(TypedDict):
-    max_ecku: _builtins.int
+    max_ecku: pulumi.Input[_builtins.int]
     """
     (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
     """
@@ -12533,27 +12533,27 @@ class GetKafkaClusterStandardArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClusterStandardArgs:
     def __init__(__self__, *,
-                 max_ecku: _builtins.int):
+                 max_ecku: pulumi.Input[_builtins.int]):
         """
-        :param _builtins.int max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
+        :param pulumi.Input[_builtins.int] max_ecku: (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         pulumi.set(__self__, "max_ecku", max_ecku)
 
     @_builtins.property
     @pulumi.getter(name="maxEcku")
-    def max_ecku(self) -> _builtins.int:
+    def max_ecku(self) -> pulumi.Input[_builtins.int]:
         """
         (Optional Number) The maximum number of Elastic Confluent Kafka Units (eCKUs) that Kafka clusters should auto-scale to. Kafka clusters with "HIGH" availability must have at least two eCKUs. For more details, see [Maximum eCKU requirements](https://docs.confluent.io/cloud/current/clusters/cluster-types.html#minimum-maximum-ecku-requirements).
         """
         return pulumi.get(self, "max_ecku")
 
     @max_ecku.setter
-    def max_ecku(self, value: _builtins.int):
+    def max_ecku(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "max_ecku", value)
 
 
 class GetKafkaClustersEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Kafka clusters belongs to, for example, `env-xyz456`.
     """
@@ -12561,31 +12561,31 @@ class GetKafkaClustersEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaClustersEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Kafka clusters belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Kafka clusters belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Kafka clusters belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetKafkaTopicCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Kafka API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Kafka API Secret.
 
@@ -12597,11 +12597,11 @@ class GetKafkaTopicCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaTopicCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Kafka API Key.
-        :param _builtins.str secret: The Kafka API Secret.
+        :param pulumi.Input[_builtins.str] key: The Kafka API Key.
+        :param pulumi.Input[_builtins.str] secret: The Kafka API Secret.
                
                > **Note:** A Kafka API key consists of a key and a secret. Kafka API keys are required to interact with Kafka clusters in Confluent Cloud. Each Kafka API key is valid for one specific Kafka cluster.
                
@@ -12612,19 +12612,19 @@ class GetKafkaTopicCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Kafka API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Kafka API Secret.
 
@@ -12635,12 +12635,12 @@ class GetKafkaTopicCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetKafkaTopicKafkaClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Kafka cluster, for example, `lkc-abc123`.
     """
@@ -12648,27 +12648,27 @@ class GetKafkaTopicKafkaClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetKafkaTopicKafkaClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Kafka cluster, for example, `lkc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetKsqlClusterEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the ksqlDB cluster belongs to, for example, `env-xyz456`.
 
@@ -12678,9 +12678,9 @@ class GetKsqlClusterEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetKsqlClusterEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the ksqlDB cluster belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the ksqlDB cluster belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12688,7 +12688,7 @@ class GetKsqlClusterEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the ksqlDB cluster belongs to, for example, `env-xyz456`.
 
@@ -12697,12 +12697,12 @@ class GetKsqlClusterEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetNetworkEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Network belongs to, for example, `env-xyz456`.
 
@@ -12712,9 +12712,9 @@ class GetNetworkEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetNetworkEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Network belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Network belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12722,7 +12722,7 @@ class GetNetworkEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Network belongs to, for example, `env-xyz456`.
 
@@ -12731,12 +12731,12 @@ class GetNetworkEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetNetworkLinkEndpointEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Network Link Endpoint belongs to, for example, `env-xyz456`.
     """
@@ -12744,27 +12744,27 @@ class GetNetworkLinkEndpointEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetNetworkLinkEndpointEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Network Link Endpoint belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Network Link Endpoint belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Network Link Endpoint belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetNetworkLinkServiceEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Network Link Service belongs to, for example, `env-1234`.
 
@@ -12774,9 +12774,9 @@ class GetNetworkLinkServiceEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetNetworkLinkServiceEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Network Link Service belongs to, for example, `env-1234`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Network Link Service belongs to, for example, `env-1234`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12784,7 +12784,7 @@ class GetNetworkLinkServiceEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Network Link Service belongs to, for example, `env-1234`.
 
@@ -12793,12 +12793,12 @@ class GetNetworkLinkServiceEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetPeeringEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Peering belongs to, for example, `env-xyz456`.
 
@@ -12808,9 +12808,9 @@ class GetPeeringEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetPeeringEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Peering belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Peering belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12818,7 +12818,7 @@ class GetPeeringEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Peering belongs to, for example, `env-xyz456`.
 
@@ -12827,12 +12827,12 @@ class GetPeeringEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetPluginEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Plugin belongs to, for example, `env-xyz456`.
     """
@@ -12840,27 +12840,27 @@ class GetPluginEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetPluginEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Plugin belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Plugin belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Plugin belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetPrivateLinkAccessEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Private Link Access belongs to, for example, `env-xyz456`.
 
@@ -12870,9 +12870,9 @@ class GetPrivateLinkAccessEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetPrivateLinkAccessEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Private Link Access belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Private Link Access belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12880,7 +12880,7 @@ class GetPrivateLinkAccessEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Private Link Access belongs to, for example, `env-xyz456`.
 
@@ -12889,12 +12889,12 @@ class GetPrivateLinkAccessEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetPrivateLinkAttachmentConnectionEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Private Link Attachment Connection belongs to, for example `env-xyz456`.
     """
@@ -12902,27 +12902,27 @@ class GetPrivateLinkAttachmentConnectionEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetPrivateLinkAttachmentConnectionEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Private Link Attachment Connection belongs to, for example `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Private Link Attachment Connection belongs to, for example `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Private Link Attachment Connection belongs to, for example `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetPrivateLinkAttachmentEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Private Link Attachment belongs to, for example `env-xyz456`.
     """
@@ -12930,27 +12930,27 @@ class GetPrivateLinkAttachmentEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetPrivateLinkAttachmentEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Private Link Attachment belongs to, for example `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Private Link Attachment belongs to, for example `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Private Link Attachment belongs to, for example `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetProviderIntegrationAuthorizationEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
     """
@@ -12958,27 +12958,27 @@ class GetProviderIntegrationAuthorizationEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetProviderIntegrationAuthorizationEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetProviderIntegrationEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Provider Integration belongs to, for example, `env-xyz456`.
 
@@ -12988,9 +12988,9 @@ class GetProviderIntegrationEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetProviderIntegrationEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Provider Integration belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Provider Integration belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -12998,7 +12998,7 @@ class GetProviderIntegrationEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Provider Integration belongs to, for example, `env-xyz456`.
 
@@ -13007,12 +13007,12 @@ class GetProviderIntegrationEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetProviderIntegrationSetupEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
     """
@@ -13020,27 +13020,27 @@ class GetProviderIntegrationSetupEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetProviderIntegrationSetupEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Provider Integration belongs to, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetRtceTopicEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the RtceTopic belongs to, for example, `env-xyz456`.
     """
@@ -13048,27 +13048,27 @@ class GetRtceTopicEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetRtceTopicEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the RtceTopic belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the RtceTopic belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the RtceTopic belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetRtceTopicKafkaClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Kafka Cluster, for example, `lkc-abc123`.
     """
@@ -13076,31 +13076,31 @@ class GetRtceTopicKafkaClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetRtceTopicKafkaClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Kafka Cluster, for example, `lkc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Kafka Cluster, for example, `lkc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Kafka Cluster, for example, `lkc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -13108,50 +13108,50 @@ class GetSchemaCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemaMetadataArgsDict(TypedDict):
-    properties: Mapping[str, _builtins.str]
+    properties: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]
     """
     (Optional Map) The custom properties to set:
     """
-    sensitives: Sequence[_builtins.str]
+    sensitives: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Optional List of Strings) A list of metadata properties to be encrypted.
     """
-    tags: Sequence['GetSchemaMetadataTagArgsDict']
+    tags: pulumi.Input[Sequence[pulumi.Input['GetSchemaMetadataTagArgsDict']]]
     """
     (Optional String List) The tags to which the rule applies, if any.
     """
@@ -13159,13 +13159,13 @@ class GetSchemaMetadataArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaMetadataArgs:
     def __init__(__self__, *,
-                 properties: Mapping[str, _builtins.str],
-                 sensitives: Sequence[_builtins.str],
-                 tags: Sequence['GetSchemaMetadataTagArgs']):
+                 properties: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]],
+                 sensitives: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 tags: pulumi.Input[Sequence[pulumi.Input['GetSchemaMetadataTagArgs']]]):
         """
-        :param Mapping[str, _builtins.str] properties: (Optional Map) The custom properties to set:
-        :param Sequence[_builtins.str] sensitives: (Optional List of Strings) A list of metadata properties to be encrypted.
-        :param Sequence['GetSchemaMetadataTagArgs'] tags: (Optional String List) The tags to which the rule applies, if any.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] properties: (Optional Map) The custom properties to set:
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] sensitives: (Optional List of Strings) A list of metadata properties to be encrypted.
+        :param pulumi.Input[Sequence[pulumi.Input['GetSchemaMetadataTagArgs']]] tags: (Optional String List) The tags to which the rule applies, if any.
         """
         pulumi.set(__self__, "properties", properties)
         pulumi.set(__self__, "sensitives", sensitives)
@@ -13173,47 +13173,47 @@ class GetSchemaMetadataArgs:
 
     @_builtins.property
     @pulumi.getter
-    def properties(self) -> Mapping[str, _builtins.str]:
+    def properties(self) -> pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]:
         """
         (Optional Map) The custom properties to set:
         """
         return pulumi.get(self, "properties")
 
     @properties.setter
-    def properties(self, value: Mapping[str, _builtins.str]):
+    def properties(self, value: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "properties", value)
 
     @_builtins.property
     @pulumi.getter
-    def sensitives(self) -> Sequence[_builtins.str]:
+    def sensitives(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Optional List of Strings) A list of metadata properties to be encrypted.
         """
         return pulumi.get(self, "sensitives")
 
     @sensitives.setter
-    def sensitives(self, value: Sequence[_builtins.str]):
+    def sensitives(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "sensitives", value)
 
     @_builtins.property
     @pulumi.getter
-    def tags(self) -> Sequence['GetSchemaMetadataTagArgs']:
+    def tags(self) -> pulumi.Input[Sequence[pulumi.Input['GetSchemaMetadataTagArgs']]]:
         """
         (Optional String List) The tags to which the rule applies, if any.
         """
         return pulumi.get(self, "tags")
 
     @tags.setter
-    def tags(self, value: Sequence['GetSchemaMetadataTagArgs']):
+    def tags(self, value: pulumi.Input[Sequence[pulumi.Input['GetSchemaMetadataTagArgs']]]):
         pulumi.set(self, "tags", value)
 
 
 class GetSchemaMetadataTagArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     (Required String) The setting name.
     """
-    values: Sequence[_builtins.str]
+    values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Required List of Strings) The list of tags.
     """
@@ -13221,46 +13221,46 @@ class GetSchemaMetadataTagArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaMetadataTagArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 values: Sequence[_builtins.str]):
+                 key: pulumi.Input[_builtins.str],
+                 values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str key: (Required String) The setting name.
-        :param Sequence[_builtins.str] values: (Required List of Strings) The list of tags.
+        :param pulumi.Input[_builtins.str] key: (Required String) The setting name.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] values: (Required List of Strings) The list of tags.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "values", values)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The setting name.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def values(self) -> Sequence[_builtins.str]:
+    def values(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Required List of Strings) The list of tags.
         """
         return pulumi.get(self, "values")
 
     @values.setter
-    def values(self, value: Sequence[_builtins.str]):
+    def values(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "values", value)
 
 
 class GetSchemaRegistryClusterConfigCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -13268,42 +13268,42 @@ class GetSchemaRegistryClusterConfigCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClusterConfigCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemaRegistryClusterConfigSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -13311,27 +13311,27 @@ class GetSchemaRegistryClusterConfigSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClusterConfigSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRegistryClusterEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
     """
@@ -13339,31 +13339,31 @@ class GetSchemaRegistryClusterEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClusterEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRegistryClusterModeCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
 
@@ -13373,11 +13373,11 @@ class GetSchemaRegistryClusterModeCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClusterModeCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
                
                > **Note:** A Schema Registry API key consists of a key and a secret. Schema Registry API keys are required to interact with Schema Registry clusters in Confluent Cloud. Each Schema Registry API key is valid for one specific Schema Registry cluster.
         """
@@ -13386,19 +13386,19 @@ class GetSchemaRegistryClusterModeCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
 
@@ -13407,12 +13407,12 @@ class GetSchemaRegistryClusterModeCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemaRegistryClusterModeSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -13420,27 +13420,27 @@ class GetSchemaRegistryClusterModeSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClusterModeSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRegistryClustersEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
     - If no environment id is specified, clusters from all environments will be displayed.
@@ -13449,16 +13449,16 @@ class GetSchemaRegistryClustersEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryClustersEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
                - If no environment id is specified, clusters from all environments will be displayed.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Schema Registry cluster belongs to, for example, `env-xyz456`.
         - If no environment id is specified, clusters from all environments will be displayed.
@@ -13466,16 +13466,16 @@ class GetSchemaRegistryClustersEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRegistryDekCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -13483,42 +13483,42 @@ class GetSchemaRegistryDekCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryDekCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemaRegistryDekSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -13526,31 +13526,31 @@ class GetSchemaRegistryDekSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryDekSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRegistryKekCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -13558,42 +13558,42 @@ class GetSchemaRegistryKekCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryKekCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemaRegistryKekSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -13601,35 +13601,35 @@ class GetSchemaRegistryKekSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRegistryKekSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemaRulesetArgsDict(TypedDict):
-    domain_rules: NotRequired[Sequence['GetSchemaRulesetDomainRuleArgsDict']]
+    domain_rules: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetDomainRuleArgsDict']]]]]
     """
     (Optional List of Blocks) supports the following:
     """
-    encoding_rules: NotRequired[Sequence['GetSchemaRulesetEncodingRuleArgsDict']]
+    encoding_rules: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetEncodingRuleArgsDict']]]]]
     """
     (Optional List of Blocks) supports the following:
     """
-    migration_rules: NotRequired[Sequence['GetSchemaRulesetMigrationRuleArgsDict']]
+    migration_rules: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetMigrationRuleArgsDict']]]]]
     """
     (Optional List of Blocks) supports the following:
     """
@@ -13637,13 +13637,13 @@ class GetSchemaRulesetArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRulesetArgs:
     def __init__(__self__, *,
-                 domain_rules: Optional[Sequence['GetSchemaRulesetDomainRuleArgs']] = None,
-                 encoding_rules: Optional[Sequence['GetSchemaRulesetEncodingRuleArgs']] = None,
-                 migration_rules: Optional[Sequence['GetSchemaRulesetMigrationRuleArgs']] = None):
+                 domain_rules: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetDomainRuleArgs']]]] = None,
+                 encoding_rules: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetEncodingRuleArgs']]]] = None,
+                 migration_rules: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetMigrationRuleArgs']]]] = None):
         """
-        :param Sequence['GetSchemaRulesetDomainRuleArgs'] domain_rules: (Optional List of Blocks) supports the following:
-        :param Sequence['GetSchemaRulesetEncodingRuleArgs'] encoding_rules: (Optional List of Blocks) supports the following:
-        :param Sequence['GetSchemaRulesetMigrationRuleArgs'] migration_rules: (Optional List of Blocks) supports the following:
+        :param pulumi.Input[Sequence[pulumi.Input['GetSchemaRulesetDomainRuleArgs']]] domain_rules: (Optional List of Blocks) supports the following:
+        :param pulumi.Input[Sequence[pulumi.Input['GetSchemaRulesetEncodingRuleArgs']]] encoding_rules: (Optional List of Blocks) supports the following:
+        :param pulumi.Input[Sequence[pulumi.Input['GetSchemaRulesetMigrationRuleArgs']]] migration_rules: (Optional List of Blocks) supports the following:
         """
         if domain_rules is not None:
             pulumi.set(__self__, "domain_rules", domain_rules)
@@ -13654,83 +13654,83 @@ class GetSchemaRulesetArgs:
 
     @_builtins.property
     @pulumi.getter(name="domainRules")
-    def domain_rules(self) -> Optional[Sequence['GetSchemaRulesetDomainRuleArgs']]:
+    def domain_rules(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetDomainRuleArgs']]]]:
         """
         (Optional List of Blocks) supports the following:
         """
         return pulumi.get(self, "domain_rules")
 
     @domain_rules.setter
-    def domain_rules(self, value: Optional[Sequence['GetSchemaRulesetDomainRuleArgs']]):
+    def domain_rules(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetDomainRuleArgs']]]]):
         pulumi.set(self, "domain_rules", value)
 
     @_builtins.property
     @pulumi.getter(name="encodingRules")
-    def encoding_rules(self) -> Optional[Sequence['GetSchemaRulesetEncodingRuleArgs']]:
+    def encoding_rules(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetEncodingRuleArgs']]]]:
         """
         (Optional List of Blocks) supports the following:
         """
         return pulumi.get(self, "encoding_rules")
 
     @encoding_rules.setter
-    def encoding_rules(self, value: Optional[Sequence['GetSchemaRulesetEncodingRuleArgs']]):
+    def encoding_rules(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetEncodingRuleArgs']]]]):
         pulumi.set(self, "encoding_rules", value)
 
     @_builtins.property
     @pulumi.getter(name="migrationRules")
-    def migration_rules(self) -> Optional[Sequence['GetSchemaRulesetMigrationRuleArgs']]:
+    def migration_rules(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetMigrationRuleArgs']]]]:
         """
         (Optional List of Blocks) supports the following:
         """
         return pulumi.get(self, "migration_rules")
 
     @migration_rules.setter
-    def migration_rules(self, value: Optional[Sequence['GetSchemaRulesetMigrationRuleArgs']]):
+    def migration_rules(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetSchemaRulesetMigrationRuleArgs']]]]):
         pulumi.set(self, "migration_rules", value)
 
 
 class GetSchemaRulesetDomainRuleArgsDict(TypedDict):
-    kind: _builtins.str
+    kind: pulumi.Input[_builtins.str]
     """
     (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
     """
-    mode: _builtins.str
+    mode: pulumi.Input[_builtins.str]
     """
     (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
     """
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     (Required String) A user-defined name that can be used to reference the rule.
     """
-    params: Mapping[str, _builtins.str]
+    params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]
     """
     (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
     """
-    tags: Sequence[_builtins.str]
+    tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Optional String List) The tags to which the rule applies, if any.
     """
-    type: _builtins.str
+    type: pulumi.Input[_builtins.str]
     """
     (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
     """
-    disabled: NotRequired[_builtins.bool]
+    disabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     (Optional Boolean) The boolean flag to control whether the rule should be disabled.
     """
-    doc: NotRequired[_builtins.str]
+    doc: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional description of the rule.
     """
-    expr: NotRequired[_builtins.str]
+    expr: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
     """
-    on_failure: NotRequired[_builtins.str]
+    on_failure: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
     """
-    on_success: NotRequired[_builtins.str]
+    on_success: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
     """
@@ -13738,29 +13738,29 @@ class GetSchemaRulesetDomainRuleArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRulesetDomainRuleArgs:
     def __init__(__self__, *,
-                 kind: _builtins.str,
-                 mode: _builtins.str,
-                 name: _builtins.str,
-                 params: Mapping[str, _builtins.str],
-                 tags: Sequence[_builtins.str],
-                 type: _builtins.str,
-                 disabled: Optional[_builtins.bool] = None,
-                 doc: Optional[_builtins.str] = None,
-                 expr: Optional[_builtins.str] = None,
-                 on_failure: Optional[_builtins.str] = None,
-                 on_success: Optional[_builtins.str] = None):
+                 kind: pulumi.Input[_builtins.str],
+                 mode: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]],
+                 tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 type: pulumi.Input[_builtins.str],
+                 disabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 doc: pulumi.Input[Optional[_builtins.str]] = None,
+                 expr: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_failure: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_success: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
-        :param _builtins.str mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
-        :param _builtins.str name: (Required String) A user-defined name that can be used to reference the rule.
-        :param Mapping[str, _builtins.str] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
-        :param Sequence[_builtins.str] tags: (Optional String List) The tags to which the rule applies, if any.
-        :param _builtins.str type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
-        :param _builtins.bool disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
-        :param _builtins.str doc: (Optional String) An optional description of the rule.
-        :param _builtins.str expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
-        :param _builtins.str on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
-        :param _builtins.str on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
+        :param pulumi.Input[_builtins.str] kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
+        :param pulumi.Input[_builtins.str] mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
+        :param pulumi.Input[_builtins.str] name: (Required String) A user-defined name that can be used to reference the rule.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] tags: (Optional String List) The tags to which the rule applies, if any.
+        :param pulumi.Input[_builtins.str] type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
+        :param pulumi.Input[_builtins.bool] disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
+        :param pulumi.Input[_builtins.str] doc: (Optional String) An optional description of the rule.
+        :param pulumi.Input[_builtins.str] expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
+        :param pulumi.Input[_builtins.str] on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
+        :param pulumi.Input[_builtins.str] on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         pulumi.set(__self__, "kind", kind)
         pulumi.set(__self__, "mode", mode)
@@ -13781,179 +13781,179 @@ class GetSchemaRulesetDomainRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def kind(self) -> _builtins.str:
+    def kind(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
         """
         return pulumi.get(self, "kind")
 
     @kind.setter
-    def kind(self, value: _builtins.str):
+    def kind(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "kind", value)
 
     @_builtins.property
     @pulumi.getter
-    def mode(self) -> _builtins.str:
+    def mode(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
         """
         return pulumi.get(self, "mode")
 
     @mode.setter
-    def mode(self, value: _builtins.str):
+    def mode(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "mode", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) A user-defined name that can be used to reference the rule.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def params(self) -> Mapping[str, _builtins.str]:
+    def params(self) -> pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]:
         """
         (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
         """
         return pulumi.get(self, "params")
 
     @params.setter
-    def params(self, value: Mapping[str, _builtins.str]):
+    def params(self, value: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "params", value)
 
     @_builtins.property
     @pulumi.getter
-    def tags(self) -> Sequence[_builtins.str]:
+    def tags(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Optional String List) The tags to which the rule applies, if any.
         """
         return pulumi.get(self, "tags")
 
     @tags.setter
-    def tags(self, value: Sequence[_builtins.str]):
+    def tags(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "tags", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
     @_builtins.property
     @pulumi.getter
-    def disabled(self) -> Optional[_builtins.bool]:
+    def disabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         (Optional Boolean) The boolean flag to control whether the rule should be disabled.
         """
         return pulumi.get(self, "disabled")
 
     @disabled.setter
-    def disabled(self, value: Optional[_builtins.bool]):
+    def disabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "disabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def doc(self) -> Optional[_builtins.str]:
+    def doc(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional description of the rule.
         """
         return pulumi.get(self, "doc")
 
     @doc.setter
-    def doc(self, value: Optional[_builtins.str]):
+    def doc(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "doc", value)
 
     @_builtins.property
     @pulumi.getter
-    def expr(self) -> Optional[_builtins.str]:
+    def expr(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
         """
         return pulumi.get(self, "expr")
 
     @expr.setter
-    def expr(self, value: Optional[_builtins.str]):
+    def expr(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "expr", value)
 
     @_builtins.property
     @pulumi.getter(name="onFailure")
-    def on_failure(self) -> Optional[_builtins.str]:
+    def on_failure(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
         """
         return pulumi.get(self, "on_failure")
 
     @on_failure.setter
-    def on_failure(self, value: Optional[_builtins.str]):
+    def on_failure(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_failure", value)
 
     @_builtins.property
     @pulumi.getter(name="onSuccess")
-    def on_success(self) -> Optional[_builtins.str]:
+    def on_success(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         return pulumi.get(self, "on_success")
 
     @on_success.setter
-    def on_success(self, value: Optional[_builtins.str]):
+    def on_success(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_success", value)
 
 
 class GetSchemaRulesetEncodingRuleArgsDict(TypedDict):
-    kind: _builtins.str
+    kind: pulumi.Input[_builtins.str]
     """
     (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
     """
-    mode: _builtins.str
+    mode: pulumi.Input[_builtins.str]
     """
     (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
     """
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     (Required String) A user-defined name that can be used to reference the rule.
     """
-    params: Mapping[str, _builtins.str]
+    params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]
     """
     (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
     """
-    tags: Sequence[_builtins.str]
+    tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Optional String List) The tags to which the rule applies, if any.
     """
-    type: _builtins.str
+    type: pulumi.Input[_builtins.str]
     """
     (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
     """
-    disabled: NotRequired[_builtins.bool]
+    disabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     (Optional Boolean) The boolean flag to control whether the rule should be disabled.
     """
-    doc: NotRequired[_builtins.str]
+    doc: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional description of the rule.
     """
-    expr: NotRequired[_builtins.str]
+    expr: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
     """
-    on_failure: NotRequired[_builtins.str]
+    on_failure: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
     """
-    on_success: NotRequired[_builtins.str]
+    on_success: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
     """
@@ -13961,29 +13961,29 @@ class GetSchemaRulesetEncodingRuleArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRulesetEncodingRuleArgs:
     def __init__(__self__, *,
-                 kind: _builtins.str,
-                 mode: _builtins.str,
-                 name: _builtins.str,
-                 params: Mapping[str, _builtins.str],
-                 tags: Sequence[_builtins.str],
-                 type: _builtins.str,
-                 disabled: Optional[_builtins.bool] = None,
-                 doc: Optional[_builtins.str] = None,
-                 expr: Optional[_builtins.str] = None,
-                 on_failure: Optional[_builtins.str] = None,
-                 on_success: Optional[_builtins.str] = None):
+                 kind: pulumi.Input[_builtins.str],
+                 mode: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]],
+                 tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 type: pulumi.Input[_builtins.str],
+                 disabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 doc: pulumi.Input[Optional[_builtins.str]] = None,
+                 expr: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_failure: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_success: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
-        :param _builtins.str mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
-        :param _builtins.str name: (Required String) A user-defined name that can be used to reference the rule.
-        :param Mapping[str, _builtins.str] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
-        :param Sequence[_builtins.str] tags: (Optional String List) The tags to which the rule applies, if any.
-        :param _builtins.str type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
-        :param _builtins.bool disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
-        :param _builtins.str doc: (Optional String) An optional description of the rule.
-        :param _builtins.str expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
-        :param _builtins.str on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
-        :param _builtins.str on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
+        :param pulumi.Input[_builtins.str] kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
+        :param pulumi.Input[_builtins.str] mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
+        :param pulumi.Input[_builtins.str] name: (Required String) A user-defined name that can be used to reference the rule.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] tags: (Optional String List) The tags to which the rule applies, if any.
+        :param pulumi.Input[_builtins.str] type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
+        :param pulumi.Input[_builtins.bool] disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
+        :param pulumi.Input[_builtins.str] doc: (Optional String) An optional description of the rule.
+        :param pulumi.Input[_builtins.str] expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
+        :param pulumi.Input[_builtins.str] on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
+        :param pulumi.Input[_builtins.str] on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         pulumi.set(__self__, "kind", kind)
         pulumi.set(__self__, "mode", mode)
@@ -14004,179 +14004,179 @@ class GetSchemaRulesetEncodingRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def kind(self) -> _builtins.str:
+    def kind(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
         """
         return pulumi.get(self, "kind")
 
     @kind.setter
-    def kind(self, value: _builtins.str):
+    def kind(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "kind", value)
 
     @_builtins.property
     @pulumi.getter
-    def mode(self) -> _builtins.str:
+    def mode(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
         """
         return pulumi.get(self, "mode")
 
     @mode.setter
-    def mode(self, value: _builtins.str):
+    def mode(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "mode", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) A user-defined name that can be used to reference the rule.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def params(self) -> Mapping[str, _builtins.str]:
+    def params(self) -> pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]:
         """
         (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
         """
         return pulumi.get(self, "params")
 
     @params.setter
-    def params(self, value: Mapping[str, _builtins.str]):
+    def params(self, value: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "params", value)
 
     @_builtins.property
     @pulumi.getter
-    def tags(self) -> Sequence[_builtins.str]:
+    def tags(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Optional String List) The tags to which the rule applies, if any.
         """
         return pulumi.get(self, "tags")
 
     @tags.setter
-    def tags(self, value: Sequence[_builtins.str]):
+    def tags(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "tags", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
     @_builtins.property
     @pulumi.getter
-    def disabled(self) -> Optional[_builtins.bool]:
+    def disabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         (Optional Boolean) The boolean flag to control whether the rule should be disabled.
         """
         return pulumi.get(self, "disabled")
 
     @disabled.setter
-    def disabled(self, value: Optional[_builtins.bool]):
+    def disabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "disabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def doc(self) -> Optional[_builtins.str]:
+    def doc(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional description of the rule.
         """
         return pulumi.get(self, "doc")
 
     @doc.setter
-    def doc(self, value: Optional[_builtins.str]):
+    def doc(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "doc", value)
 
     @_builtins.property
     @pulumi.getter
-    def expr(self) -> Optional[_builtins.str]:
+    def expr(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
         """
         return pulumi.get(self, "expr")
 
     @expr.setter
-    def expr(self, value: Optional[_builtins.str]):
+    def expr(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "expr", value)
 
     @_builtins.property
     @pulumi.getter(name="onFailure")
-    def on_failure(self) -> Optional[_builtins.str]:
+    def on_failure(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
         """
         return pulumi.get(self, "on_failure")
 
     @on_failure.setter
-    def on_failure(self, value: Optional[_builtins.str]):
+    def on_failure(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_failure", value)
 
     @_builtins.property
     @pulumi.getter(name="onSuccess")
-    def on_success(self) -> Optional[_builtins.str]:
+    def on_success(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         return pulumi.get(self, "on_success")
 
     @on_success.setter
-    def on_success(self, value: Optional[_builtins.str]):
+    def on_success(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_success", value)
 
 
 class GetSchemaRulesetMigrationRuleArgsDict(TypedDict):
-    kind: _builtins.str
+    kind: pulumi.Input[_builtins.str]
     """
     (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
     """
-    mode: _builtins.str
+    mode: pulumi.Input[_builtins.str]
     """
     (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
     """
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     (Required String) A user-defined name that can be used to reference the rule.
     """
-    params: Mapping[str, _builtins.str]
+    params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]
     """
     (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
     """
-    tags: Sequence[_builtins.str]
+    tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     (Optional String List) The tags to which the rule applies, if any.
     """
-    type: _builtins.str
+    type: pulumi.Input[_builtins.str]
     """
     (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
     """
-    disabled: NotRequired[_builtins.bool]
+    disabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     (Optional Boolean) The boolean flag to control whether the rule should be disabled.
     """
-    doc: NotRequired[_builtins.str]
+    doc: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional description of the rule.
     """
-    expr: NotRequired[_builtins.str]
+    expr: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
     """
-    on_failure: NotRequired[_builtins.str]
+    on_failure: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
     """
-    on_success: NotRequired[_builtins.str]
+    on_success: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
     """
@@ -14184,29 +14184,29 @@ class GetSchemaRulesetMigrationRuleArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaRulesetMigrationRuleArgs:
     def __init__(__self__, *,
-                 kind: _builtins.str,
-                 mode: _builtins.str,
-                 name: _builtins.str,
-                 params: Mapping[str, _builtins.str],
-                 tags: Sequence[_builtins.str],
-                 type: _builtins.str,
-                 disabled: Optional[_builtins.bool] = None,
-                 doc: Optional[_builtins.str] = None,
-                 expr: Optional[_builtins.str] = None,
-                 on_failure: Optional[_builtins.str] = None,
-                 on_success: Optional[_builtins.str] = None):
+                 kind: pulumi.Input[_builtins.str],
+                 mode: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 params: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]],
+                 tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 type: pulumi.Input[_builtins.str],
+                 disabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 doc: pulumi.Input[Optional[_builtins.str]] = None,
+                 expr: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_failure: pulumi.Input[Optional[_builtins.str]] = None,
+                 on_success: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
-        :param _builtins.str mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
-        :param _builtins.str name: (Required String) A user-defined name that can be used to reference the rule.
-        :param Mapping[str, _builtins.str] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
-        :param Sequence[_builtins.str] tags: (Optional String List) The tags to which the rule applies, if any.
-        :param _builtins.str type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
-        :param _builtins.bool disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
-        :param _builtins.str doc: (Optional String) An optional description of the rule.
-        :param _builtins.str expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
-        :param _builtins.str on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
-        :param _builtins.str on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
+        :param pulumi.Input[_builtins.str] kind: (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
+        :param pulumi.Input[_builtins.str] mode: (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
+        :param pulumi.Input[_builtins.str] name: (Required String) A user-defined name that can be used to reference the rule.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] params: (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] tags: (Optional String List) The tags to which the rule applies, if any.
+        :param pulumi.Input[_builtins.str] type: (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
+        :param pulumi.Input[_builtins.bool] disabled: (Optional Boolean) The boolean flag to control whether the rule should be disabled.
+        :param pulumi.Input[_builtins.str] doc: (Optional String) An optional description of the rule.
+        :param pulumi.Input[_builtins.str] expr: (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
+        :param pulumi.Input[_builtins.str] on_failure: (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
+        :param pulumi.Input[_builtins.str] on_success: (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         pulumi.set(__self__, "kind", kind)
         pulumi.set(__self__, "mode", mode)
@@ -14227,139 +14227,139 @@ class GetSchemaRulesetMigrationRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def kind(self) -> _builtins.str:
+    def kind(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The kind of the rule. Accepted values are `CONDITION` and `TRANSFORM`. `CONDITION` - validate the value of a field, `TRANSFORM` - transform the value of a field. Data quality rules use `CONDITION` kind, data transformation, encryption and migration rules use `TRANSFORM` kind.
         """
         return pulumi.get(self, "kind")
 
     @kind.setter
-    def kind(self, value: _builtins.str):
+    def kind(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "kind", value)
 
     @_builtins.property
     @pulumi.getter
-    def mode(self) -> _builtins.str:
+    def mode(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The mode of the rule. Accepted values are `UPGRADE`, `DOWNGRADE`, `UPDOWN`, `WRITE`, `READ`, and `WRITEREAD`.
         """
         return pulumi.get(self, "mode")
 
     @mode.setter
-    def mode(self, value: _builtins.str):
+    def mode(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "mode", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) A user-defined name that can be used to reference the rule.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def params(self) -> Mapping[str, _builtins.str]:
+    def params(self) -> pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]:
         """
         (Optional Configuration Block) A set of static parameters for the rule, which is optional. These are key-value pairs that are passed to the rule.
         """
         return pulumi.get(self, "params")
 
     @params.setter
-    def params(self, value: Mapping[str, _builtins.str]):
+    def params(self, value: pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "params", value)
 
     @_builtins.property
     @pulumi.getter
-    def tags(self) -> Sequence[_builtins.str]:
+    def tags(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         (Optional String List) The tags to which the rule applies, if any.
         """
         return pulumi.get(self, "tags")
 
     @tags.setter
-    def tags(self, value: Sequence[_builtins.str]):
+    def tags(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "tags", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         """
         (Required String) The type of rule, which invokes a specific rule executor that will run the rule. Google Common Expression Language (`CEL`) is used for data quality and transformation rules, Confluent `ENCRYPT` is used for data encryption rules, and `JSONata` is used for migration rules.
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
     @_builtins.property
     @pulumi.getter
-    def disabled(self) -> Optional[_builtins.bool]:
+    def disabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         (Optional Boolean) The boolean flag to control whether the rule should be disabled.
         """
         return pulumi.get(self, "disabled")
 
     @disabled.setter
-    def disabled(self, value: Optional[_builtins.bool]):
+    def disabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "disabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def doc(self) -> Optional[_builtins.str]:
+    def doc(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional description of the rule.
         """
         return pulumi.get(self, "doc")
 
     @doc.setter
-    def doc(self, value: Optional[_builtins.str]):
+    def doc(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "doc", value)
 
     @_builtins.property
     @pulumi.getter
-    def expr(self) -> Optional[_builtins.str]:
+    def expr(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) The rule body. Data quality and transformation rules use `CEL` language expressions, data migration rules use `JSONata` expressions. Defaults to "".
         """
         return pulumi.get(self, "expr")
 
     @expr.setter
-    def expr(self, value: Optional[_builtins.str]):
+    def expr(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "expr", value)
 
     @_builtins.property
     @pulumi.getter(name="onFailure")
-    def on_failure(self) -> Optional[_builtins.str]:
+    def on_failure(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule fails, otherwise the built-in action type `ERROR` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, as mentioned above.
         """
         return pulumi.get(self, "on_failure")
 
     @on_failure.setter
-    def on_failure(self, value: Optional[_builtins.str]):
+    def on_failure(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_failure", value)
 
     @_builtins.property
     @pulumi.getter(name="onSuccess")
-    def on_success(self) -> Optional[_builtins.str]:
+    def on_success(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional String) An optional action to execute if the rule succeeds, otherwise the built-in action type `NONE` is used. For `UPDOWN` and `WRITEREAD` rules, one can specify two actions separated by commas, such as `NONE,ERROR` for a `WRITEREAD` rule. In this case `NONE` applies to `WRITE` and `ERROR` applies to `READ`.
         """
         return pulumi.get(self, "on_success")
 
     @on_success.setter
-    def on_success(self, value: Optional[_builtins.str]):
+    def on_success(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "on_success", value)
 
 
 class GetSchemaSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14367,31 +14367,31 @@ class GetSchemaSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemaSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSchemasCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -14399,50 +14399,50 @@ class GetSchemasCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemasCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSchemasFilterArgsDict(TypedDict):
-    deleted: NotRequired[_builtins.bool]
+    deleted: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     The boolean flag to control whether to return soft deleted schemas. Defaults to `false`.
     """
-    latest_only: NotRequired[_builtins.bool]
+    latest_only: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     The boolean flag to control whether to return latest schema versions only for each matching subject. Defaults to `false`.
     """
-    subject_prefix: NotRequired[_builtins.str]
+    subject_prefix: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The prefix of the subjects (in other words, the namespaces), representing the subjects under which the schemas are registered.
     """
@@ -14450,13 +14450,13 @@ class GetSchemasFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemasFilterArgs:
     def __init__(__self__, *,
-                 deleted: Optional[_builtins.bool] = None,
-                 latest_only: Optional[_builtins.bool] = None,
-                 subject_prefix: Optional[_builtins.str] = None):
+                 deleted: pulumi.Input[Optional[_builtins.bool]] = None,
+                 latest_only: pulumi.Input[Optional[_builtins.bool]] = None,
+                 subject_prefix: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool deleted: The boolean flag to control whether to return soft deleted schemas. Defaults to `false`.
-        :param _builtins.bool latest_only: The boolean flag to control whether to return latest schema versions only for each matching subject. Defaults to `false`.
-        :param _builtins.str subject_prefix: The prefix of the subjects (in other words, the namespaces), representing the subjects under which the schemas are registered.
+        :param pulumi.Input[_builtins.bool] deleted: The boolean flag to control whether to return soft deleted schemas. Defaults to `false`.
+        :param pulumi.Input[_builtins.bool] latest_only: The boolean flag to control whether to return latest schema versions only for each matching subject. Defaults to `false`.
+        :param pulumi.Input[_builtins.str] subject_prefix: The prefix of the subjects (in other words, the namespaces), representing the subjects under which the schemas are registered.
         """
         if deleted is not None:
             pulumi.set(__self__, "deleted", deleted)
@@ -14467,43 +14467,43 @@ class GetSchemasFilterArgs:
 
     @_builtins.property
     @pulumi.getter
-    def deleted(self) -> Optional[_builtins.bool]:
+    def deleted(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         The boolean flag to control whether to return soft deleted schemas. Defaults to `false`.
         """
         return pulumi.get(self, "deleted")
 
     @deleted.setter
-    def deleted(self, value: Optional[_builtins.bool]):
+    def deleted(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "deleted", value)
 
     @_builtins.property
     @pulumi.getter(name="latestOnly")
-    def latest_only(self) -> Optional[_builtins.bool]:
+    def latest_only(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         The boolean flag to control whether to return latest schema versions only for each matching subject. Defaults to `false`.
         """
         return pulumi.get(self, "latest_only")
 
     @latest_only.setter
-    def latest_only(self, value: Optional[_builtins.bool]):
+    def latest_only(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "latest_only", value)
 
     @_builtins.property
     @pulumi.getter(name="subjectPrefix")
-    def subject_prefix(self) -> Optional[_builtins.str]:
+    def subject_prefix(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The prefix of the subjects (in other words, the namespaces), representing the subjects under which the schemas are registered.
         """
         return pulumi.get(self, "subject_prefix")
 
     @subject_prefix.setter
-    def subject_prefix(self, value: Optional[_builtins.str]):
+    def subject_prefix(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "subject_prefix", value)
 
 
 class GetSchemasSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14511,31 +14511,31 @@ class GetSchemasSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSchemasSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSubjectConfigCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -14543,42 +14543,42 @@ class GetSubjectConfigCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSubjectConfigCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSubjectConfigSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14586,31 +14586,31 @@ class GetSubjectConfigSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSubjectConfigSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetSubjectModeCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -14618,42 +14618,42 @@ class GetSubjectModeCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSubjectModeCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetSubjectModeSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14661,31 +14661,31 @@ class GetSubjectModeSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetSubjectModeSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetTableflowTopicCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Tableflow API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Tableflow API Secret.
 
@@ -14697,11 +14697,11 @@ class GetTableflowTopicCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetTableflowTopicCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Tableflow API Key.
-        :param _builtins.str secret: The Tableflow API Secret.
+        :param pulumi.Input[_builtins.str] key: The Tableflow API Key.
+        :param pulumi.Input[_builtins.str] secret: The Tableflow API Secret.
                
                > **Note:** A Tableflow API key consists of a key and a secret. Tableflow API keys are required to interact with Tableflow Topics in Confluent Cloud.
                
@@ -14712,19 +14712,19 @@ class GetTableflowTopicCredentialsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Tableflow API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Tableflow API Secret.
 
@@ -14735,12 +14735,12 @@ class GetTableflowTopicCredentialsArgs:
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetTableflowTopicEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment, for example, `env-abc123`.
     """
@@ -14748,27 +14748,27 @@ class GetTableflowTopicEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetTableflowTopicEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment, for example, `env-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment, for example, `env-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment, for example, `env-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetTableflowTopicKafkaClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Kafka cluster, for example, `lkc-abc123`.
     """
@@ -14776,31 +14776,31 @@ class GetTableflowTopicKafkaClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetTableflowTopicKafkaClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Kafka cluster, for example, `lkc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Kafka cluster, for example, `lkc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetTagBindingCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -14808,42 +14808,42 @@ class GetTagBindingCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetTagBindingCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetTagBindingSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14851,31 +14851,31 @@ class GetTagBindingSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetTagBindingSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetTagCredentialsArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Key.
     """
-    secret: _builtins.str
+    secret: pulumi.Input[_builtins.str]
     """
     The Schema Registry API Secret.
     """
@@ -14883,42 +14883,42 @@ class GetTagCredentialsArgsDict(TypedDict):
 @pulumi.input_type
 class GetTagCredentialsArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 secret: _builtins.str):
+                 key: pulumi.Input[_builtins.str],
+                 secret: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str key: The Schema Registry API Key.
-        :param _builtins.str secret: The Schema Registry API Secret.
+        :param pulumi.Input[_builtins.str] key: The Schema Registry API Key.
+        :param pulumi.Input[_builtins.str] secret: The Schema Registry API Secret.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "secret", secret)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def secret(self) -> _builtins.str:
+    def secret(self) -> pulumi.Input[_builtins.str]:
         """
         The Schema Registry API Secret.
         """
         return pulumi.get(self, "secret")
 
     @secret.setter
-    def secret(self, value: _builtins.str):
+    def secret(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "secret", value)
 
 
 class GetTagSchemaRegistryClusterArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
     """
@@ -14926,27 +14926,27 @@ class GetTagSchemaRegistryClusterArgsDict(TypedDict):
 @pulumi.input_type
 class GetTagSchemaRegistryClusterArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         pulumi.set(__self__, "id", id)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Schema Registry cluster, for example, `lsrc-abc123`.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 
 class GetTransitGatewayAttachmentEnvironmentArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of the Environment that the Transit Gateway Attachment belongs to, for example, `env-xyz456`.
 
@@ -14956,9 +14956,9 @@ class GetTransitGatewayAttachmentEnvironmentArgsDict(TypedDict):
 @pulumi.input_type
 class GetTransitGatewayAttachmentEnvironmentArgs:
     def __init__(__self__, *,
-                 id: _builtins.str):
+                 id: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: The ID of the Environment that the Transit Gateway Attachment belongs to, for example, `env-xyz456`.
+        :param pulumi.Input[_builtins.str] id: The ID of the Environment that the Transit Gateway Attachment belongs to, for example, `env-xyz456`.
                
                > **Note:** Exactly one from the `id` and `display_name` attributes must be specified.
         """
@@ -14966,7 +14966,7 @@ class GetTransitGatewayAttachmentEnvironmentArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of the Environment that the Transit Gateway Attachment belongs to, for example, `env-xyz456`.
 
@@ -14975,7 +14975,7 @@ class GetTransitGatewayAttachmentEnvironmentArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
 

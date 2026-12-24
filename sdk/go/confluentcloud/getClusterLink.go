@@ -34,10 +34,10 @@ import (
 //			main, err := confluentcloud.GetClusterLink(ctx, &confluentcloud.LookupClusterLinkArgs{
 //				LinkName:     "main-link",
 //				RestEndpoint: pulumi.StringRef(west.RestEndpoint),
-//				KafkaCluster: confluentcloud.GetClusterLinkKafkaCluster{
+//				KafkaCluster: &confluentcloud.GetClusterLinkKafkaCluster{
 //					Id: west.Id,
 //				},
-//				Credentials: confluentcloud.GetClusterLinkCredentials{
+//				Credentials: &confluentcloud.GetClusterLinkCredentials{
 //					Key:    app_manager_west_cluster_api_key.Id,
 //					Secret: app_manager_west_cluster_api_key.Secret,
 //				},
@@ -96,7 +96,7 @@ import (
 //			main, err := confluentcloud.GetClusterLink(ctx, &confluentcloud.LookupClusterLinkArgs{
 //				LinkName:     "main-link",
 //				RestEndpoint: pulumi.StringRef(west.RestEndpoint),
-//				KafkaCluster: confluentcloud.GetClusterLinkKafkaCluster{
+//				KafkaCluster: &confluentcloud.GetClusterLinkKafkaCluster{
 //					Id: west.Id,
 //				},
 //			}, nil)

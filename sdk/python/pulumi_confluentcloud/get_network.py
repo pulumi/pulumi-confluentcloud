@@ -335,9 +335,9 @@ def get_network(display_name: Optional[_builtins.str] = None,
         zonal_subdomains=pulumi.get(__ret__, 'zonal_subdomains'),
         zone_infos=pulumi.get(__ret__, 'zone_infos'),
         zones=pulumi.get(__ret__, 'zones'))
-def get_network_output(display_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_network_output(display_name: pulumi.Input[Optional[_builtins.str]] = None,
                        environment: pulumi.Input[Optional[Union['GetNetworkEnvironmentArgs', 'GetNetworkEnvironmentArgsDict', 'outputs.GetNetworkEnvironmentResult']]] = None,
-                       id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       id: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNetworkResult]:
     """
     ## 

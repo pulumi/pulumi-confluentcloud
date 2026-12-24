@@ -106,7 +106,7 @@ def get_switchover_endpoints(environment_crn: Optional[_builtins.str] = None,
         switchover_endpoints=pulumi.get(__ret__, 'switchover_endpoints'),
         switchover_pair_id=pulumi.get(__ret__, 'switchover_pair_id'))
 def get_switchover_endpoints_output(environment_crn: pulumi.Input[Optional[_builtins.str]] = None,
-                                    switchover_pair_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                    switchover_pair_id: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSwitchoverEndpointsResult]:
     """
     [![Preview](https://img.shields.io/badge/Lifecycle%20Stage-Preview-%2300afba)](https://docs.confluent.io/cloud/current/api.html#section/Versioning/API-Lifecycle-Policy)

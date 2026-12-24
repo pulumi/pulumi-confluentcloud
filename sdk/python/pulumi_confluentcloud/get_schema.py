@@ -279,12 +279,12 @@ def get_schema(credentials: Optional[Union['GetSchemaCredentialsArgs', 'GetSchem
         skip_validation_during_plan=pulumi.get(__ret__, 'skip_validation_during_plan'),
         subject_name=pulumi.get(__ret__, 'subject_name'),
         version=pulumi.get(__ret__, 'version'))
-def get_schema_output(credentials: pulumi.Input[Optional[Optional[Union['GetSchemaCredentialsArgs', 'GetSchemaCredentialsArgsDict', 'outputs.GetSchemaCredentialsResult']]]] = None,
-                      metadata: pulumi.Input[Optional[Optional[Union['GetSchemaMetadataArgs', 'GetSchemaMetadataArgsDict', 'outputs.GetSchemaMetadataResult']]]] = None,
-                      rest_endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      ruleset: pulumi.Input[Optional[Optional[Union['GetSchemaRulesetArgs', 'GetSchemaRulesetArgsDict', 'outputs.GetSchemaRulesetResult']]]] = None,
+def get_schema_output(credentials: pulumi.Input[Optional[Union['GetSchemaCredentialsArgs', 'GetSchemaCredentialsArgsDict', 'outputs.GetSchemaCredentialsResult']]] = None,
+                      metadata: pulumi.Input[Optional[Union['GetSchemaMetadataArgs', 'GetSchemaMetadataArgsDict', 'outputs.GetSchemaMetadataResult']]] = None,
+                      rest_endpoint: pulumi.Input[Optional[_builtins.str]] = None,
+                      ruleset: pulumi.Input[Optional[Union['GetSchemaRulesetArgs', 'GetSchemaRulesetArgsDict', 'outputs.GetSchemaRulesetResult']]] = None,
                       schema_identifier: pulumi.Input[Optional[_builtins.int]] = None,
-                      schema_registry_cluster: pulumi.Input[Optional[Optional[Union['GetSchemaSchemaRegistryClusterArgs', 'GetSchemaSchemaRegistryClusterArgsDict', 'outputs.GetSchemaSchemaRegistryClusterResult']]]] = None,
+                      schema_registry_cluster: pulumi.Input[Optional[Union['GetSchemaSchemaRegistryClusterArgs', 'GetSchemaSchemaRegistryClusterArgsDict', 'outputs.GetSchemaSchemaRegistryClusterResult']]] = None,
                       subject_name: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSchemaResult]:
     """

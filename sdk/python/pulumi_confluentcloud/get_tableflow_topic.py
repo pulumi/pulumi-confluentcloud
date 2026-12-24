@@ -341,7 +341,7 @@ def get_tableflow_topic(credentials: Optional[Union['GetTableflowTopicCredential
         table_formats=pulumi.get(__ret__, 'table_formats'),
         table_path=pulumi.get(__ret__, 'table_path'),
         write_mode=pulumi.get(__ret__, 'write_mode'))
-def get_tableflow_topic_output(credentials: pulumi.Input[Optional[Optional[Union['GetTableflowTopicCredentialsArgs', 'GetTableflowTopicCredentialsArgsDict', 'outputs.GetTableflowTopicCredentialsResult']]]] = None,
+def get_tableflow_topic_output(credentials: pulumi.Input[Optional[Union['GetTableflowTopicCredentialsArgs', 'GetTableflowTopicCredentialsArgsDict', 'outputs.GetTableflowTopicCredentialsResult']]] = None,
                                display_name: pulumi.Input[Optional[_builtins.str]] = None,
                                environment: pulumi.Input[Optional[Union['GetTableflowTopicEnvironmentArgs', 'GetTableflowTopicEnvironmentArgsDict', 'outputs.GetTableflowTopicEnvironmentResult']]] = None,
                                kafka_cluster: pulumi.Input[Optional[Union['GetTableflowTopicKafkaClusterArgs', 'GetTableflowTopicKafkaClusterArgsDict', 'outputs.GetTableflowTopicKafkaClusterResult']]] = None,

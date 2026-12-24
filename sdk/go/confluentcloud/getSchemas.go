@@ -32,16 +32,16 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			main, err := confluentcloud.GetSchemas(ctx, &confluentcloud.GetSchemasArgs{
-//				SchemaRegistryCluster: confluentcloud.GetSchemasSchemaRegistryCluster{
+//				SchemaRegistryCluster: &confluentcloud.GetSchemasSchemaRegistryCluster{
 //					Id: essentials.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(essentials.RestEndpoint),
-//				Filter: confluentcloud.GetSchemasFilter{
+//				Filter: &confluentcloud.GetSchemasFilter{
 //					SubjectPrefix: pulumi.StringRef("examples.record"),
 //					LatestOnly:    pulumi.BoolRef(false),
 //					Deleted:       pulumi.BoolRef(true),
 //				},
-//				Credentials: confluentcloud.GetSchemasCredentials{
+//				Credentials: &confluentcloud.GetSchemasCredentials{
 //					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
 //					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},
@@ -71,7 +71,7 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			main, err := confluentcloud.GetSchemas(ctx, &confluentcloud.GetSchemasArgs{
-//				Filter: confluentcloud.GetSchemasFilter{
+//				Filter: &confluentcloud.GetSchemasFilter{
 //					SubjectPrefix: pulumi.StringRef("examples.record"),
 //					LatestOnly:    pulumi.BoolRef(false),
 //					Deleted:       pulumi.BoolRef(true),

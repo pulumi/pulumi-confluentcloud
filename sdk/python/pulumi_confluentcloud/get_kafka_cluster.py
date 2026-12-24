@@ -352,14 +352,14 @@ def get_kafka_cluster(basics: Optional[Sequence[Union['GetKafkaClusterBasicArgs'
         region=pulumi.get(__ret__, 'region'),
         rest_endpoint=pulumi.get(__ret__, 'rest_endpoint'),
         standards=pulumi.get(__ret__, 'standards'))
-def get_kafka_cluster_output(basics: pulumi.Input[Optional[Optional[Sequence[Union['GetKafkaClusterBasicArgs', 'GetKafkaClusterBasicArgsDict', 'outputs.GetKafkaClusterBasicResult']]]]] = None,
-                             dedicated: pulumi.Input[Optional[Optional[Union['GetKafkaClusterDedicatedArgs', 'GetKafkaClusterDedicatedArgsDict', 'outputs.GetKafkaClusterDedicatedResult']]]] = None,
-                             display_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             enterprises: pulumi.Input[Optional[Optional[Sequence[Union['GetKafkaClusterEnterpriseArgs', 'GetKafkaClusterEnterpriseArgsDict', 'outputs.GetKafkaClusterEnterpriseResult']]]]] = None,
+def get_kafka_cluster_output(basics: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetKafkaClusterBasicArgs', 'GetKafkaClusterBasicArgsDict', 'outputs.GetKafkaClusterBasicResult']]]]] = None,
+                             dedicated: pulumi.Input[Optional[Union['GetKafkaClusterDedicatedArgs', 'GetKafkaClusterDedicatedArgsDict', 'outputs.GetKafkaClusterDedicatedResult']]] = None,
+                             display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                             enterprises: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetKafkaClusterEnterpriseArgs', 'GetKafkaClusterEnterpriseArgsDict', 'outputs.GetKafkaClusterEnterpriseResult']]]]] = None,
                              environment: pulumi.Input[Optional[Union['GetKafkaClusterEnvironmentArgs', 'GetKafkaClusterEnvironmentArgsDict', 'outputs.GetKafkaClusterEnvironmentResult']]] = None,
-                             freights: pulumi.Input[Optional[Optional[Sequence[Union['GetKafkaClusterFreightArgs', 'GetKafkaClusterFreightArgsDict', 'outputs.GetKafkaClusterFreightResult']]]]] = None,
-                             id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             standards: pulumi.Input[Optional[Optional[Sequence[Union['GetKafkaClusterStandardArgs', 'GetKafkaClusterStandardArgsDict', 'outputs.GetKafkaClusterStandardResult']]]]] = None,
+                             freights: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetKafkaClusterFreightArgs', 'GetKafkaClusterFreightArgsDict', 'outputs.GetKafkaClusterFreightResult']]]]] = None,
+                             id: pulumi.Input[Optional[_builtins.str]] = None,
+                             standards: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetKafkaClusterStandardArgs', 'GetKafkaClusterStandardArgsDict', 'outputs.GetKafkaClusterStandardResult']]]]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKafkaClusterResult]:
     """
     [![General Availability](https://img.shields.io/badge/Lifecycle%20Stage-General%20Availability-%2345c6e8)](https://docs.confluent.io/cloud/current/api.html#section/Versioning/API-Lifecycle-Policy)
