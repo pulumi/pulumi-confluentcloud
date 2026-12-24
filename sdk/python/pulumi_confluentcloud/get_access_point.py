@@ -214,7 +214,7 @@ def get_access_point(environment: Optional[Union['GetAccessPointEnvironmentArgs'
         gcp_ingress_private_service_connect_endpoints=pulumi.get(__ret__, 'gcp_ingress_private_service_connect_endpoints'),
         id=pulumi.get(__ret__, 'id'))
 def get_access_point_output(environment: pulumi.Input[Optional[Union['GetAccessPointEnvironmentArgs', 'GetAccessPointEnvironmentArgsDict', 'outputs.GetAccessPointEnvironmentResult']]] = None,
-                            gcp_egress_private_service_connect_endpoints: pulumi.Input[Optional[Optional[Sequence[Union['GetAccessPointGcpEgressPrivateServiceConnectEndpointArgs', 'GetAccessPointGcpEgressPrivateServiceConnectEndpointArgsDict', 'outputs.GetAccessPointGcpEgressPrivateServiceConnectEndpointResult']]]]] = None,
+                            gcp_egress_private_service_connect_endpoints: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetAccessPointGcpEgressPrivateServiceConnectEndpointArgs', 'GetAccessPointGcpEgressPrivateServiceConnectEndpointArgsDict', 'outputs.GetAccessPointGcpEgressPrivateServiceConnectEndpointResult']]]]] = None,
                             id: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAccessPointResult]:
     """

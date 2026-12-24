@@ -39,7 +39,7 @@ import (
 //					Id: stagingConfluentKafkaCluster.Id,
 //				},
 //				DisplayName: "tableflow-example",
-//				Credentials: confluentcloud.GetTableflowTopicCredentials{
+//				Credentials: &confluentcloud.GetTableflowTopicCredentials{
 //					Key:    env_admin_tableflow_api_key.Id,
 //					Secret: env_admin_tableflow_api_key.Secret,
 //				},

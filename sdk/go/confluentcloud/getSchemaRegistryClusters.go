@@ -30,7 +30,7 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			_, err := confluentcloud.GetSchemaRegistryClusters(ctx, &confluentcloud.GetSchemaRegistryClustersArgs{
-//				Environment: confluentcloud.GetSchemaRegistryClustersEnvironment{
+//				Environment: &confluentcloud.GetSchemaRegistryClustersEnvironment{
 //					Id: "env-xyz456",
 //				},
 //			}, nil)

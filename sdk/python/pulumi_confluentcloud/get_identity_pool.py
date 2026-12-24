@@ -157,8 +157,8 @@ def get_identity_pool(display_name: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         identity_claim=pulumi.get(__ret__, 'identity_claim'),
         identity_provider=pulumi.get(__ret__, 'identity_provider'))
-def get_identity_pool_output(display_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_identity_pool_output(display_name: pulumi.Input[Optional[_builtins.str]] = None,
+                             id: pulumi.Input[Optional[_builtins.str]] = None,
                              identity_provider: pulumi.Input[Optional[Union['GetIdentityPoolIdentityProviderArgs', 'GetIdentityPoolIdentityProviderArgsDict', 'outputs.GetIdentityPoolIdentityProviderResult']]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetIdentityPoolResult]:
     """

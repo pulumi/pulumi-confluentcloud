@@ -32,13 +32,13 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			purchase_v1, err := confluentcloud.GetSchema(ctx, &confluentcloud.LookupSchemaArgs{
-//				SchemaRegistryCluster: confluentcloud.GetSchemaSchemaRegistryCluster{
+//				SchemaRegistryCluster: &confluentcloud.GetSchemaSchemaRegistryCluster{
 //					Id: essentials.Id,
 //				},
 //				RestEndpoint:     pulumi.StringRef(essentials.RestEndpoint),
 //				SubjectName:      "proto-purchase-value",
 //				SchemaIdentifier: 10001,
-//				Credentials: confluentcloud.GetSchemaCredentials{
+//				Credentials: &confluentcloud.GetSchemaCredentials{
 //					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
 //					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},

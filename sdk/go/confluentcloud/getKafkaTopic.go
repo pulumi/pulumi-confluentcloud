@@ -32,12 +32,12 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			orders, err := confluentcloud.GetKafkaTopic(ctx, &confluentcloud.LookupKafkaTopicArgs{
-//				KafkaCluster: confluentcloud.GetKafkaTopicKafkaCluster{
+//				KafkaCluster: &confluentcloud.GetKafkaTopicKafkaCluster{
 //					Id: basic_cluster.Id,
 //				},
 //				TopicName:    "orders",
 //				RestEndpoint: basic_cluster.RestEndpoint,
-//				Credentials: confluentcloud.GetKafkaTopicCredentials{
+//				Credentials: &confluentcloud.GetKafkaTopicCredentials{
 //					Key:    "<Kafka API Key for confluent_kafka_cluster.basic-cluster>",
 //					Secret: "<Kafka API Secret for confluent_kafka_cluster.basic-cluster>",
 //				},

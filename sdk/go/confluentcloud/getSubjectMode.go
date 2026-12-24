@@ -32,12 +32,12 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			purchase_v1, err := confluentcloud.GetSubjectMode(ctx, &confluentcloud.LookupSubjectModeArgs{
-//				SchemaRegistryCluster: confluentcloud.GetSubjectModeSchemaRegistryCluster{
+//				SchemaRegistryCluster: &confluentcloud.GetSubjectModeSchemaRegistryCluster{
 //					Id: essentials.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(essentials.RestEndpoint),
 //				SubjectName:  "proto-purchase-value",
-//				Credentials: confluentcloud.GetSubjectModeCredentials{
+//				Credentials: &confluentcloud.GetSubjectModeCredentials{
 //					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
 //					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},

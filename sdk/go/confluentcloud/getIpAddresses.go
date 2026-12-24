@@ -33,7 +33,7 @@ import (
 //	func main() {
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			main, err := confluentcloud.GetIpAddresses(ctx, &confluentcloud.GetIpAddressesArgs{
-//				Filter: confluentcloud.GetIpAddressesFilter{
+//				Filter: &confluentcloud.GetIpAddressesFilter{
 //					Clouds: []string{
 //						"AWS",
 //					},

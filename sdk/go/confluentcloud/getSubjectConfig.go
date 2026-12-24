@@ -40,12 +40,12 @@ import (
 //				return err
 //			}
 //			example, err := confluentcloud.GetSubjectConfig(ctx, &confluentcloud.LookupSubjectConfigArgs{
-//				SchemaRegistryCluster: confluentcloud.GetSubjectConfigSchemaRegistryCluster{
+//				SchemaRegistryCluster: &confluentcloud.GetSubjectConfigSchemaRegistryCluster{
 //					Id: essentials.Id,
 //				},
 //				RestEndpoint: pulumi.StringRef(essentials.RestEndpoint),
 //				SubjectName:  "proto-purchase-value",
-//				Credentials: confluentcloud.GetSubjectConfigCredentials{
+//				Credentials: &confluentcloud.GetSubjectConfigCredentials{
 //					Key:    "<Schema Registry API Key for data.confluent_schema_registry_cluster.essentials>",
 //					Secret: "<Schema Registry API Secret for data.confluent_schema_registry_cluster.essentials>",
 //				},
